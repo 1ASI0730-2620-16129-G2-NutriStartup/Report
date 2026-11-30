@@ -2486,7 +2486,7 @@ AV1: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202416903_upc_edu_pe/IQD
 
 TB1: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202416903_upc_edu_pe/IQBP77KddUpTQZ7KRc-lagnpAe2UYFMLgSJYk7_htmq-eaM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=Ymd7rj
 
-AV2: 
+AV2: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202416903_upc_edu_pe/IQAIGWSWHxHaTLXxbqAsRbuPASKU4e_HXGhh_JiVUcSmUM8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=MnlWJg
 
 **Anexo B - Repositorios del proyecto**
 
