@@ -121,25 +121,9 @@ En conjunto, estas contribuciones permitieron distribuir las responsabilidades e
 
 **Evidencias de colaboración - AV1:**
 
-<img src="assets/images/Contributions_And_Collaboration1.png">
+<img src="assets/images/contributors1-1.png">
 
-<img src="assets/images/Contributions_And_Collaboration2.png">
-
-<img src="assets/images/Contributions_And_Collaboration3.png">
-
-<img src="assets/images/Contributions_And_Collaboration4.png">
-
-<img src="assets/images/Contributions_And_Collaboration5.png">
-
-<img src="assets/images/Contributions_And_Collaboration6.png">
-
-<img src="assets/images/Contributions_And_Collaboration7.png">
-
-<img src="assets/images/Contributions_And_Collaboration8.png">
-
-<img src="assets/images/Contributions_And_Collaboration9.png">
-
-<img src="assets/images/Contributions_And_Collaboration10.png">
+<img src="assets/images/contributors1-2.png">
 
 ### TB1: Contributions and Collaboration
 
@@ -154,21 +138,9 @@ En conjunto, estas actividades permitieron consolidar la información de NutriAp
 
 **Evidencias de colaboración - TB1:**
 
-<img src="assets/images/Contributions_And_Collaboration11.png">
+<img src="assets/images/contributors2-1.png">
 
-<img src="assets/images/Contributions_And_Collaboration12.png">
-
-<img src="assets/images/Contributions_And_Collaboration13.png">
-
-<img src="assets/images/Contributions_And_Collaboration14.png">
-
-<img src="assets/images/Contributions_And_Collaboration15.png">
-
-<img src="assets/images/Contributions_And_Collaboration16.png">
-
-<img src="assets/images/Contributions_And_Collaboration17.png">
-
-<img src="assets/images/Contributions_And_Collaboration18.png">
+<img src="assets/images/contributors2-2.png">
 
 ## Contenido
 
