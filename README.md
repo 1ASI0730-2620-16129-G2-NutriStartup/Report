@@ -578,12 +578,28 @@ Ian prefiere utilizar solo su celular, por su comodidad, indicando que usaría l
 |--------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|--------------|
 | Persona que desea reducir su peso    | [Entrevista - 1er segmento objetivo - Reyna.mp4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418250_upc_edu_pe/IQALxUMf-7IJSYYjTGmz_323AeVCUVKwezavhrncBzTUMp4?e=NxGDbP&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) | 00:00      | 4:59 min     |
 
-![Entrevista-2seg-1](assets/images/Entrevista-N2-Reyna.jpeg)
+![Entrevista-1seg-2](assets/images/Entrevista-N2-Reyna.jpeg)
 
 **Resumen:**
 Reyna es una persona que busca reducir y controlar su peso principalmente para sentirse bien consigo misma y mejorar su condición física, enfrentando como principales obstáculos la falta de constancia, el control de antojos y la falta de organización que la llevan a abandonar las rutinas cuando se siente cansada, ocupada o desmotivada por no ver resultados rápidos. Aunque en el pasado ha intentado seguir dietas y ejercicios que le han resultado complicados de mantener a largo plazo, no ha utilizado aplicaciones previas de control, pero le gustaría probar una que le sirva de guía. Prefiere un plan alimenticio flexible que se adapte a su rutina y considera que los ejercicios más cómodos son las caminatas, correr o ir al gimnasio. Para mantenerse constante, valora positivamente que la herramienta incluya recordatorios, seguimiento de avances y recomendaciones personalizadas mediante inteligencia artificial, llegando a calificar como extraordinario que también pudiera conectarla directamente con un nutricionista.
 
 ---
+**Entrevista N° 3**
+
+| **Nombres y apellidos** | **Edad** | **Distrito**  |
+|-------------------------|----------|---------------|
+| Benjamin Peraltilla     | 20       | San Martin de Porres |
+
+| **Segmento**                       | **URL**                                                                                                                                                                                                                                                                                                                                                                      | **Inicio** | **Duración** |
+|------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|--------------|
+| Persona que desea reducir su peso  | [Entrevista - 1er seg obj - Benjamin Peraltilla.mp4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202316162_upc_edu_pe/IQBp6nPaDsRLRpVWXLze5Fc6AaCV5onDLzEDn4aGs8T3abI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=POedxl)  | 00:00      | 3:57 min     |
+
+![Entrevista-1seg-3](assets/images/entrevista-segmento1-3.png)
+
+**Resumen:** Benjamin Peraltilla desea reducir su peso para mejorar su salud, sentirse mejor consigo mismo y mantener una mejor condición física. Sus principales dificultades son la falta de constancia, la organización de sus comidas y la dificultad para equilibrar una alimentación saludable con sus actividades cotidianas. Ha intentado seguir dietas y rutinas de ejercicio anteriormente, pero algunas le resultaron demasiado exigentes o difíciles de mantener a largo plazo. Además, señala que la falta de resultados rápidos puede disminuir su motivación y llevarlo a abandonar sus objetivos. Por ello, prefiere un plan alimenticio flexible, con alternativas variadas y ejercicios accesibles, como caminar, correr o realizar rutinas en casa. Considera que una aplicación móvil fácil de utilizar podría ayudarlo a organizar sus hábitos, registrar su alimentación y consultar sus avances. También valora positivamente la posibilidad de recibir recomendaciones personalizadas mediante inteligencia artificial, establecer objetivos, recibir recordatorios y visualizar su progreso mediante gráficos. Asimismo, considera importante que la plataforma facilite el acceso a la orientación de un nutricionista y proteja la privacidad de su información personal.
+
+---
+
 #### Segmento 2: Nutricionistas que desean generar ingresos adicionales
 
 **Entrevista N° 1**
@@ -2352,6 +2368,22 @@ Finalmente, las apreciaciones recopiladas servirán como insumo para el registro
 ![Entrevista-1seg-1](assets/images/entrevista-validacion-persona-1.png)
 
 **Resumen:** El entrevistado comunicó que sus principales dificultades son mantener la constancia en su alimentación y actividad física, así como organizar sus comidas por falta de tiempo. Consideró que la plataforma ofrece funcionalidades útiles para gestionar su perfil, establecer objetivos nutricionales, registrar preferencias y restricciones alimentarias, consultar recomendaciones y realizar un seguimiento de su progreso. Sin embargo, identificó oportunidades de mejora en la claridad de los formularios, las confirmaciones de registro, la navegación y la organización de algunas secciones. También destacó la importancia de contar con una buena experiencia desde dispositivos móviles y garantizar la privacidad de sus datos. También expresó interés en utilizar la aplicación, siempre que sea sencilla, ofrezca recomendaciones personalizadas y permita visualizar sus avances.
+
+---
+
+**Entrevista N° 2**
+
+| **Nombres y apellidos** | **Edad** | **Distrito** |
+|-------------------------|----------|--------------|
+| Ian Figueroa            | 21       | Pueblo Libre |
+
+| **Segmento**   | **URL**                                                                                                                                                                                            | **Inicio** | **Duración** |
+|----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|--------------|
+| Personas que quieren reducir su peso | [Validation Interview - 1er segmento objetivo - Ian Figueroa.mp4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202316162_upc_edu_pe/IQDf22yWe0LJQqusFGXk4M4vARnTVk4eu-ZYNrtkHG2bQZg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=KKpW17)  | 00:00      | 04:51 min    |
+
+![Entrevista-1seg-2](assets/images/entrevista-validacion-persona-2.png)
+
+**Resumen:** El entrevistado Ian Figueroa busca reducir o controlar su peso principalmente para mejorar su salud, su apariencia física y su condición física. Entre sus principales dificultades se encuentran la falta de tiempo, los cambios en sus horarios y la dificultad para mantener la constancia en sus hábitos saludables. Aunque ha probado rutinas de ejercicio y aplicaciones con guías de entrenamiento, reconoce que le resulta complicado mantener una rutina cuando esta no se adapta a sus actividades diarias. Asimismo, considera que organizar sus comidas es un desafío, especialmente cuando tiene una agenda ocupada. Ian preferiría seguir un plan alimenticio flexible, con comidas fáciles de preparar y adaptadas a sus gustos y presupuesto. También considera útiles las recomendaciones personalizadas mediante inteligencia artificial, siempre que sean confiables y puedan complementarse con la orientación de un nutricionista. Finalmente, destacó la importancia de utilizar una aplicación móvil sencilla que le permita registrar sus hábitos, visualizar su progreso mediante estadísticas y recibir recordatorios que lo ayuden a mantener la motivación.
 
 ---
 
