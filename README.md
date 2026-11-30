@@ -231,15 +231,24 @@ En conjunto, estas actividades permitieron consolidar la información de NutriAp
             - [5.2.2.6. Services Documentation Evidence for Sprint Review](#5226-services-documentation-evidence-for-sprint-review)
             - [5.2.2.7. Software Deployment Evidence for Sprint Review](#5227-software-deployment-evidence-for-sprint-review)
             - [5.2.2.8. Team Collaboration Insights during Sprint](#5228-team-collaboration-insights-during-sprint)
-        - [5.2.2. Sprint 3](#523-sprint-3)
-            - [5.2.2.1. Sprint Planning 3](#5231-sprint-planning-3)
-            - [5.2.2.2. Aspect Leaders and Collaborators](#5232-aspect-leaders-and-collaborators)
-            - [5.2.2.3. Sprint Backlog 3](#5233-sprint-backlog-3)
-            - [5.2.2.4. Development Evidence for Sprint Review](#5234-development-evidence-for-sprint-review)
-            - [5.2.2.5. Execution Evidence for Sprint Review](#5235-execution-evidence-for-sprint-review)
-            - [5.2.2.6. Services Documentation Evidence for Sprint Review](#5236-services-documentation-evidence-for-sprint-review)
-            - [5.2.2.7. Software Deployment Evidence for Sprint Review](#5237-software-deployment-evidence-for-sprint-review)
-            - [5.2.2.8. Team Collaboration Insights during Sprint](#5238-team-collaboration-insights-during-sprint)
+        - [5.2.3. Sprint 3](#523-sprint-3)
+            - [5.2.3.1. Sprint Planning 3](#5231-sprint-planning-3)
+            - [5.2.3.2. Aspect Leaders and Collaborators](#5232-aspect-leaders-and-collaborators)
+            - [5.2.3.3. Sprint Backlog 3](#5233-sprint-backlog-3)
+            - [5.2.3.4. Development Evidence for Sprint Review](#5234-development-evidence-for-sprint-review)
+            - [5.2.3.5. Execution Evidence for Sprint Review](#5235-execution-evidence-for-sprint-review)
+            - [5.2.3.6. Services Documentation Evidence for Sprint Review](#5236-services-documentation-evidence-for-sprint-review)
+            - [5.2.3.7. Software Deployment Evidence for Sprint Review](#5237-software-deployment-evidence-for-sprint-review)
+            - [5.2.3.8. Team Collaboration Insights during Sprint](#5238-team-collaboration-insights-during-sprint)
+        - [5.2.4. Sprint 4](#524-sprint-4)
+            - [5.2.4.1. Sprint Planning 4](#5241-sprint-planning-3)
+            - [5.2.4.2. Aspect Leaders and Collaborators](#5242-aspect-leaders-and-collaborators)
+            - [5.2.4.3. Sprint Backlog 4](#5233-sprint-backlog-4)
+            - [5.2.4.4. Development Evidence for Sprint Review](#5244-development-evidence-for-sprint-review)
+            - [5.2.4.5. Execution Evidence for Sprint Review](#5245-execution-evidence-for-sprint-review)
+            - [5.2.4.6. Services Documentation Evidence for Sprint Review](#5246-services-documentation-evidence-for-sprint-review)
+            - [5.2.4.7. Software Deployment Evidence for Sprint Review](#5247-software-deployment-evidence-for-sprint-review)
+            - [5.2.4.8. Team Collaboration Insights during Sprint](#5238-team-collaboration-insights-during-sprint)
     - [5.3. Validation Interviews](#53-validation-interviews)
         - [5.3.1. Diseño de Entrevistas](#531-diseño-de-entrevistas)
         - [5.3.2. Registro de Entrevistas](#532-registro-de-entrevistas)
@@ -2211,6 +2220,7 @@ El desarrollo se organizó mediante ramas de funcionalidad correspondientes a lo
 
 
 Las evidencias presentadas permiten identificar los cambios realizados durante el Sprint 3 y verificar el desarrollo de las funcionalidades asignadas.
+
 #### 5.2.3.5. Execution Evidence for Sprint Review
 
 Durante el Sprint 3 de NutriApp Integral, se desarrollaron y mejoraron funcionalidades orientadas al registro de hábitos, la definición de objetivos, el registro de alimentación y la actividad física. Estas funcionalidades permiten que los usuarios gestionen información relacionada con sus hábitos saludables y realicen un seguimiento de sus objetivos. Además de la primera versión del backend.
@@ -2280,6 +2290,10 @@ La API está desarrollada con ASP.NET Core y utiliza rutas versionadas bajo el p
 #### 5.2.3.8. Team Collaboration Insights during Sprint
 
 ![Sprint 3 insights](assets/images/sprint3.png)
+
+### 5.2.4. Sprint 4
+
+En esta sección se presenta la planificación y el desarrollo correspondiente al Sprint 4 del proyecto NutriApp Integral. Se describen los objetivos establecidos para esta iteración, las historias de usuario y tareas seleccionadas, así como la distribución de responsabilidades entre los integrantes del equipo. Asimismo, se documentan las actividades realizadas y las evidencias obtenidas durante el desarrollo, revisión y validación del incremento del producto. Finalmente, se presentan los aspectos relacionados con la colaboración y el desempeño del equipo, con el propósito de reflejar los avances alcanzados y el cumplimiento de los objetivos propuestos para este sprint.
 
 ## 5.3. Validation Interviews
 
