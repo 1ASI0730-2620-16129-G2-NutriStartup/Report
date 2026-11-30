@@ -2046,6 +2046,10 @@ Durante el Sprint 2, el equipo avanzó en la implementación de la aplicación f
 
 En esta sección se presentan las evidencias de ejecución correspondientes al Sprint 2 de NutriApp Integral, con el propósito de mostrar los avances y resultados obtenidos durante esta iteración. Estas evidencias permiten visualizar el funcionamiento de las funcionalidades desarrolladas, así como verificar el cumplimiento de las User Stories seleccionadas para el sprint. Asimismo, constituyen un respaldo para la revisión del incremento del producto, facilitando la evaluación del trabajo realizado por el equipo e identificando los aspectos que pueden mejorarse en las siguientes iteraciones.
 
+A continuación, se presentan capturas de lo implementado:
+
+<img src="assets/images/">
+
 #### 5.2.2.6. Services Documentation Evidence for Sprint Review
 
 En este Sprint no se consumió el RESTful Web API definitivo de NutriApp Integral, ya que su desarrollo corresponde a otro componente de la arquitectura y estaba previsto para sprints posteriores (TS-01 a TS-08). En su lugar, la aplicación frontend consume un **Mock API** implementado con `json-server`, cuyos datos se definen en `db.json` y cuyas rutas se estandarizan en `routes.json`. De esta forma, el cliente trabaja con la misma estructura de endpoints que luego expondrá el backend, y cada bounded context accede a su recurso mediante las clases `BaseApi` y `BaseEndpoint` del Shared BC.
@@ -2464,9 +2468,23 @@ Finalmente, las apreciaciones recopiladas servirán como insumo para el registro
 |----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|--------------|
 | Nutricionista  | [Validation Interview - 2do segmento objetivo - Aida Luján.mp4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202416903_upc_edu_pe/IQDoOyEWR6R8RKxUto9dcdCoATnkrLUG83NJsPusfIjvZFU?e=LYXmAA)  | 00:00      | 19:29 min    |
 
-![Entrevista-2seg-1](assets/images/entrevista-validacion-nutricionista-1.png)
+![Entrevista-1seg-2](assets/images/entrevista-validacion-nutricionista-1.png)
 
 **Resumen:** Aida Luján es una nutricionista con casi 30 años de experiencia profesional, durante los cuales ha trabajado en diversos hospitales y universidades. Durante la entrevista, destacó que NutriApp Integral es una propuesta interesante, ya que considera que puede facilitar las actividades cotidianas de los nutricionistas, reducir el tiempo dedicado a tareas administrativas y permitir una mayor dedicación al contacto directo con los pacientes. Asimismo, señaló que la información presentada en la landing page es clara y permite comprender fácilmente el propósito de la plataforma. Al explorar el prototipo, pudo navegar por las diferentes secciones, crear un plan nutricional, registrar información de una consulta y actualizar su perfil profesional. Consideró que la navegación es sencilla, práctica e intuitiva, incluso en comparación con otros sistemas utilizados por el personal de salud para registrar historias clínicas y evoluciones de pacientes. Entre las funcionalidades más útiles, destacó la gestión de planes nutricionales, especialmente porque permite reutilizar planes existentes y realizar las adaptaciones necesarias para pacientes con condiciones similares, como aquellos que presentan diabetes. Sin embargo, recomendó incorporar campos adicionales para registrar datos antropométricos, como peso, talla y circunferencia de cintura, así como resultados de laboratorio, incluyendo glucosa, hemoglobina, hemoglobina glicosilada y perfiles hepáticos y lipídicos. También sugirió ampliar la información nutricional de los planes para incluir cantidades de proteínas y lípidos, además de las kilocalorías. Finalmente, consideró que estas incorporaciones permitirían realizar evaluaciones más completas y facilitarían el seguimiento nutricional de los pacientes, especialmente cuando un profesional debe atender a un número elevado de personas durante su jornada laboral.
+
+**Entrevista N° 2**
+
+| **Nombres y apellidos** | **Edad** | **Distrito** |
+|--------------------------|----------|--------------|
+| Sofía López              | 59       | La Molina   |
+
+| **Segmento**   | **URL**                                                                                                                                                                                            | **Inicio** | **Duración** |
+|----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|--------------|
+| Nutricionista  | [Validation Interview - 2do segmento objetivo - Sofía López.mp4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202416903_upc_edu_pe/IQC8Sa8lhJFHTZIazxerFDkeAdMIty81Qmtx9EBEI-jdzjw?e=rWIHsG)  | 00:00      | 19:50 min    |
+
+![Entrevista-2seg-2](assets/images/entrevista-validacion-nutricionista-2.png)
+
+**Resumen:** Sofía Marisol López Ramírez es una licenciada en Nutrición que trabaja para la Marina de Guerra del Perú y cuenta con aproximadamente 30 años de experiencia en el ámbito de la nutrición clínica. Durante la entrevista, destacó que NutriApp Integral es una propuesta interesante y didáctica, ya que considera que puede facilitar la elaboración de historias clínicas, el registro de información de los pacientes y el seguimiento de sus avances. Asimismo, señaló que la información presentada en la landing page permite comprender las principales funcionalidades de la plataforma, tanto para los nutricionistas como para las personas que buscan mejorar su salud y controlar su peso. Al explorar el prototipo, pudo observar las funcionalidades de gestión de planes nutricionales, planes de comida, recomendaciones de alimentos, registro de consultas y actualización del perfil profesional. Consideró que estas herramientas pueden beneficiar tanto al nutricionista como al paciente, especialmente al facilitar la planificación y el seguimiento nutricional. Sin embargo, indicó que al inicio podría resultarle un poco difícil navegar por las diferentes secciones debido a su poca familiaridad con este tipo de sistemas, aunque considera que con la práctica podría utilizarlas sin mayores inconvenientes. Entre los aspectos más útiles, destacó la posibilidad de captar nuevos pacientes mediante la plataforma, lo que también podría representar una oportunidad para generar ingresos adicionales. Finalmente, no propuso mejoras específicas durante la entrevista, pues consideró que la plataforma le parecía práctica y que necesitaría familiarizarse más con ella para identificar posibles recomendaciones.
 
 ### 5.3.3. Evaluaciones según heurísticas
 
@@ -2557,7 +2575,7 @@ AV2: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202416903_upc_edu_pe/IQA
 
 Reporte del Proyecto: https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Report
 
-Landign Page: https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Frontend-Application
+Landing Page: https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Frontend-Application
 
 Aplicación Frontend: https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Frontend-Application
 
