@@ -1913,6 +1913,16 @@ A continuación, presentaremos los principales aspectos considerados durante el 
 | **Sprint 2 Velocity**                 | 60 Story Points                                                                                                                                                                                                                                                                                                                                                                                 |
 | **Sum of Story Points for Sprint 2**  | 60 Story Points                                                                                                                                                                                                                                                                                                                                                                                 |
 
+**Las User Stories seleccionadas para el Sprint 2 fueron las siguientes:**
+
+| **User Story** | **Título**                  | **Story Points** |
+|----------------|--------------------------------------------|------------------|
+| US-06          | Registro de usuario         | 3                |
+| US-07          | Inicio de sesión            | 2                |
+| US-08          | Gestión del perfil personal | 5                |
+| US-10          | Definición de objetivos     | 3                |
+| **Total**      | **4 User Stories**          | **13**           |
+
 #### 5.2.2.2. Aspect Leaders and Collaborators
 
 En esta sección se presenta la Leadership-and-Collaboration Matrix (LACX) correspondiente al Sprint 2 de NutriApp Integral, con el propósito de identificar a los líderes y colaboradores responsables de los principales aspectos comprendidos dentro del alcance del sprint.
@@ -2147,6 +2157,18 @@ A continuación, presentaremos los principales aspectos considerados durante el 
 | **Sprint 3 Velocity**                | 24 Story Points                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 | **Sum of Story Points for Sprint 3** | 24 Story Points                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 
+**Las User Stories seleccionadas para el Sprint 3 fueron las siguientes:**
+
+| **User Story** | **Título**                  | **Story Points** |
+|----------------|------------------------------------|------------------|
+| US-09          | Registro de hábitos         | 5                |
+| US-10          | Definición de objetivos            | 3                |
+| US-13          | Registro de alimentación | 3                |
+| US-14          | Registro de actividad física     | 3                |
+| TS-03          | API de hábitos     | 5                |
+| TS-04          | API de alimentación y actividad física     | 5                |
+| **Total**      | **6 User Stories**          | **13**           |
+
 #### 5.2.3.2. Aspect Leaders and Collaborators
 
 En esta sección se presenta la Leadership-and-Collaboration Matrix (LACX) correspondiente al Sprint 3 de NutriApp Integral, con el propósito de identificar a los líderes y colaboradores responsables de los principales aspectos comprendidos dentro del alcance del sprint.
@@ -2333,6 +2355,13 @@ A continuación, presentaremos los principales aspectos considerados durante el 
 | **Sprint 4 Goal**                    | Integrar el frontend con los servicios backend de NutriApp Integral, permitiendo que las funcionalidades desarrolladas durante las iteraciones anteriores puedan comunicarse correctamente con los servicios REST y gestionar la información de los usuarios de manera persistente. Asimismo, realizar las pruebas de integración necesarias, corregir los errores identificados y preparar la versión final de la plataforma para su despliegue. **Métrica de cumplimiento:** Completar las actividades de integración comprometidas, verificar el funcionamiento de las funcionalidades conectadas mediante pruebas y realizar el despliegue de la versión final de la plataforma. |
 | **Sprint 4 Velocity**                | 08 Story Points                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 | **Sum of Story Points for Sprint 4** | 08 Story Points                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+
+**Las User Stories seleccionadas para el Sprint 4 fueron las siguientes:**
+
+| **User Story** | **Título**                  | **Story Points** |
+|----------------|-------------------------------------------------|------------------|
+| TS-06          | Integración del frontend con el backend         | 8                |
+| **Total**      | **1 User Stories**          | **8**           |
 
 #### 5.2.4.2. Aspect Leaders and Collaborators
 
