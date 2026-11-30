@@ -1952,6 +1952,12 @@ En esta sección se presenta el **Sprint Backlog 2 de NutriApp Integral**, elabo
 | 12  | US-23             | Reserva de consulta digital     | Appointment Management         |                8 |
 | 13  | US-24             | Registro de consulta digital    | Appointment Management         |                5 |
 
+**Evidencia del Board del Sprint 2**
+
+<img src="assets/images/Sprint_Backlog_2.png">
+
+**URL público del Board:** https://trello.com/b/WEX46lo2/sprint-backlog-2
+
 **Work-items / Tasks**
 
 | **User Story ID** | **User Story Title**            | **Work-Item / Task ID** | **Work-Item / Task Title**                    | **Description**                                                                                        | **Estimation (Hours)** | **Assigned To**                        | **Status** |
@@ -2160,6 +2166,12 @@ Esta matriz permite establecer responsabilidades claras y facilitar la coordinac
 #### 5.2.3.3. Sprint Backlog 3
 
 El Sprint Backlog 3 de NutriApp Integral se elaboró a partir del objetivo establecido durante la planificación del sprint: implementar las funcionalidades de registro de hábitos, definición de objetivos, registro de alimentación y registro de actividad física, junto con los servicios REST necesarios para gestionar estos registros. Para organizar el trabajo, se seleccionaron seis User Stories del Product Backlog (cuatro historias de usuario y dos historias técnicas), con un total de 24 Story Points, que permiten distribuir y realizar seguimiento de las actividades previstas.
+
+**Evidencia del Board del Sprint 3**
+
+<img src="assets/images/Sprint_Backlog_3.png">
+
+**URL público del Board:** https://trello.com/b/LiqTFsjq/sprint-backlog-3
 
 El tablero del Sprint 3 se utiliza para visualizar las tareas, sus responsables y su estado de avance. A continuación, se presenta la evidencia del tablero utilizado por el equipo.
 
