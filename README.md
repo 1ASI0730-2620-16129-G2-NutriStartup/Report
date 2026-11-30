@@ -2126,7 +2126,7 @@ La URL base de los servicios se resuelve desde el archivo de entorno (*environme
 
 Para el desarrollo de este segundo sprint, todos los miembros del equipo desarrollaron y colaboraron de manera activa y continua. De tal modo, se muestra como evidencia los insights de cada miembro del equipo.
 
-**Aplicacion FrontEnd:** https://nutriapp-integral-fronte-a5799.web.app/
+**Aplicacion FrontEnd:** https://nutriapp-frontend.web.app/
 
 **Flujo de trabajo aplicado:**
 * Cada integrante trabajó en ramas individuales siguiendo la convención `feature/{bounded context name}`, creadas desde la rama develop.
@@ -2585,7 +2585,7 @@ Plataforma Backend: https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Backe
 
 URL de Landing Page: https://nutriapp-integral-landingpage.firebaseapp.com/
 
-URL del Frontend: https://nutriapp-integral-fronte-a5799.web.app/iam/sign-in
+URL del Frontend: https://nutriapp-frontend.web.app/
 
 URL del Backend: https://nutriapp-backend-api.onrender.com/Scalar/
 
