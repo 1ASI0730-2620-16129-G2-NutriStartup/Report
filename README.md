@@ -99,7 +99,13 @@
 | 39.0    | 06/11/2026 | Poly Gabriel Alcantara Baldeon            | Se actualizó la sección de Style Guidelines.                                                                                                                                                         |
 | 40.0    | 08/11/2026 | Alejandro Franklin Mendoza Vergara        | Se añadió la sección de Team Collaboration Insights during Sprint del Sprint 2.                                                                                                                      |
 | 41.0    | 09/11/2026 | Gabriel Alejandro Vilchez Vite            | Se añadió la sección de Validation Interviews y la de Diseño de Entrevistas.                                                                                                                         |
-| 42.0    | 20/11 2026 | Poly Gabriel Alcantara Baldeon            | Se añadió el Sprint Backlog 3.                                                                                                                                                                       |
+| 42.0    | 20/11/2026 | Poly Gabriel Alcantara Baldeon            | Se añadió el Sprint Backlog 3.                                                                                                                                                                       |
+| 43.0| 26/11/2026| Gabriel Alejandro Vilchez Vite | Se actualizaró la sección de anexos.|
+| 44.0| 29/11/2026| Poly Gabriel Alcantara Baldeon| Se actualizó el student outcome y la sección de Development Evidence for Sprint Review del Sprint 3. |
+| 45.0| 29/11/2026| Gabriel Alejandro Vilchez Vite| Se actualizaron los Sprint Backlog 2 y 3, el student outcome y se empezó con el sprint 4. |
+| 46.0| 30/11/2026| Giordano Sebastian Del Ángel Trejo Espejo| Se añadió una entrevista a la sección de Validation Interview y se actualizó el student outcome.|
+| 47.0| 30/11/2026| Gabriel Alejandro Vilchez Vite| Se agrego el Sprint Planning 4 y la sección de Aspect Leaders and Collaborators del Sprint 4, además se actualizó los anteriores Sprint Planning y ñps Execution Evidence. Yambién se añadio un nuevo validation interview. |
+| 48.0 | 30/11/2026| Poly Gabriel Alcantara Baldeon| Se actualizó el Execution Evidence for Sprint 2 y 3 y las conclusiones del student outcome, además se añadió el Sprint Backlog 4.|
 
 ## Project Report Collaboration Insights
 
@@ -141,6 +147,21 @@ En conjunto, estas actividades permitieron consolidar la información de NutriAp
 <img src="assets/images/contributors2-1.png">
 
 <img src="assets/images/contributors2-2.png">
+
+### AV2: Contributions and Collaboration
+
+Durante el desarrollo de la Evaluación de Desempeño 2 (AV2), los integrantes del equipo continuaron trabajando de manera colaborativa en la construcción y documentación de NutriApp Integral. Las actividades realizadas estuvieron orientadas principalmente a completar las evidencias de los sprints, actualizar los artefactos de diseño y arquitectura, mejorar la documentación del proyecto y desarrollar las actividades de validación de la solución.
+
+Las contribuciones de los integrantes se distribuyeron de la siguiente manera:
+
+* Giordano Sebastian Del Ángel Trejo Espejo: Contribuyó con la actualización de las evidencias correspondientes al Sprint 1 y la incorporación de la sección Software Deployment Evidence for Sprint Review. Asimismo, participó en la actualización de los mockups de la Landing Page para las versiones de escritorio y móvil, además de realizar modificaciones en el diagrama de componentes. Estas actividades permitieron mantener actualizados los elementos de diseño y arquitectura del proyecto.
+* Alejandro Franklin Mendoza Vergara: Participó en la elaboración de las conclusiones y en la incorporación del Sprint Backlog 2. Posteriormente, contribuyó con las secciones Development Evidence for Sprint Review y Services Documentation Evidence for Sprint Review del Sprint 2. También incorporó la sección Team Collaboration Insights during Sprint correspondiente a dicha iteración, fortaleciendo la documentación de las actividades y evidencias del trabajo realizado por el equipo.
+* Gabriel Alejandro Vilchez Vite: Contribuyó con la incorporación de la sección de Anexos y la actualización de la documentación del Sprint 1, incluyendo las evidencias de desarrollo y ejecución para su revisión. Asimismo, añadió la sección Project Report Collaboration Insights, participó en la elaboración del Sprint Planning 3 y de su correspondiente matriz Aspect Leaders and Collaborators. Finalmente, incorporó la sección Validation Interviews y el diseño de las entrevistas, documentando las actividades realizadas para recopilar las opiniones de los representantes de los segmentos objetivo.
+* Poly Gabriel Alcantara Baldeon: Contribuyó con la actualización de la sección Style Guidelines, permitiendo mantener documentados los lineamientos visuales establecidos para el desarrollo de la plataforma.
+
+En conjunto, estas contribuciones permitieron avanzar en diferentes aspectos del proyecto, desde la actualización de los elementos visuales y arquitectónicos hasta la documentación de los resultados de los sprints y la validación de la propuesta. La distribución de responsabilidades facilitó que cada integrante aportara desde diferentes áreas de trabajo, complementando los avances individuales con el objetivo común de mantener una documentación completa y coherente de NutriApp Integral.
+
+informe durante esta etapa, identificando las contribuciones de cada integrante y manteniendo un historial organizado de las actualizaciones realizadas. De esta manera, el trabajo colaborativo durante la AV2 contribuyó al fortalecimiento de la documentación y al seguimiento del desarrollo progresivo de la solución.
 
 ## Contenido
 
