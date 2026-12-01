@@ -3102,6 +3102,32 @@ Presentaremos nuestra experiencia de trabajo colaborativo, las responsabilidades
 
 # Bibliografía
 
+Adzic, G. (2012). Impact mapping: Making a big impact with software products and projects. Provoking Thoughts.
+
+Brown, S. (s. f.). The C4 model for visualising software architecture. https://c4model.com/
+
+Evans, E. (2003). Domain-driven design: Tackling complexity in the heart of software. Addison-Wesley Professional.
+
+Gothelf, J., & Seiden, J. (2024). Lean UX (3.ª ed.). O’Reilly Media.
+
+Microsoft. (s. f.). ASP.NET Core documentation. Microsoft Learn. https://learn.microsoft.com/en-us/aspnet/core/?view=aspnetcore-10.0
+
+Microsoft. (s. f.). Entity Framework Core documentation. Microsoft Learn. https://learn.microsoft.com/en-us/ef/core/
+
+Nielsen, J. (1994, 24 de abril). 10 usability heuristics for user interface design. Nielsen Norman Group. https://www.nngroup.com/articles/ten-usability-heuristics/
+
+Object Management Group. (2017). OMG Unified Modeling Language (OMG UML), version 2.5.1. https://www.omg.org/spec/UML/2.5.1/
+
+OpenAPI Initiative. (2024, 24 de octubre). OpenAPI specification, version 3.1.1. https://spec.openapis.org/oas/v3.1.1.html
+
+Oracle. (s. f.). MySQL 8.4 reference manual. https://dev.mysql.com/doc/refman/8.4/en/
+
+Schwaber, K., & Sutherland, J. (2020). The Scrum guide. https://scrumguides.org/scrum-guide.html
+
+Vernon, V. (2013). Implementing domain-driven design. Addison-Wesley Professional.
+
+World Wide Web Consortium. (2023, 5 de octubre). Web Content Accessibility Guidelines (WCAG) 2.2. https://www.w3.org/TR/WCAG22/
+
 # Anexos
 
 **Anexo A - Videos de Exposiciones**
