@@ -2910,6 +2910,8 @@ TB1: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202416903_upc_edu_pe/IQB
 
 AV2: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202416903_upc_edu_pe/IQAIGWSWHxHaTLXxbqAsRbuPASKU4e_HXGhh_JiVUcSmUM8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=MnlWJg
 
+TB2: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202416903_upc_edu_pe/IQD5Ld23VKdASLTq3-ZrRGTmAbw29QBgJfjDcMFLFkGnWEU?e=9WWncA&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D
+
 **Anexo B - Repositorios del proyecto**
 
 Reporte del Proyecto: https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Report
