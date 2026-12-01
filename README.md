@@ -2354,7 +2354,7 @@ Durante este sprint se implementó la primera versión de la API REST utilizando
 
 Como evidencia complementaria, se presenta el video de demostración de las funcionalidades desarrolladas durante esta iteración.
 
-[Ver video de demostración del Sprint 3](https://youtu.be/gneEDEEq9ow)
+Ver video de demostración del Sprint 3:[https://youtu.be/gneEDEEq9ow](https://youtu.be/gneEDEEq9ow)
 
 #### 5.2.3.6. Services Documentation Evidence for Sprint Review
 
@@ -2401,6 +2401,54 @@ La API está desarrollada con ASP.NET Core y utiliza rutas versionadas bajo el p
 | Nutrition – Food Recommendations | GET | `/api/v1/meal-plans/{mealPlanId}/food-recommendations` | Recupera las recomendaciones alimentarias correspondientes a un plan de comida específico. |
 
 #### 5.2.3.7. Software Deployment Evidence for Sprint Review
+
+Durante el Sprint 3 de NutriApp Integral, se mantuvieron disponibles los productos digitales que habían sido publicados durante las iteraciones anteriores y se continuó trabajando en los servicios backend para su despliegue. El proceso de despliegue de NutriApp Integral abarcó la Landing Page, la Web Application y el Web Service.
+
+**Despliegue de la Landing Page**
+
+La Landing Page de NutriApp Integral se encontraba publicada mediante Firebase Hosting desde el sprint anterior y durante el Sprint 3 se mantuvo disponible.
+
+- Plataforma de despliegue: Firebase Hosting
+
+- URL de acceso: [https://nutriapp-integral-landingpage.firebaseapp.com](https://nutriapp-integral-landingpage.firebaseapp.com)
+
+- Evidencias del despliegue:
+
+![Deploy-LandingPage](assets/images/deploy-landingpage.jpeg)
+
+---
+
+**Despliegue de la Web Application**
+
+La Web Application de NutriApp Integral también se encontraba publicada mediante Firebase Hosting, también se configuraron reglas de reescritura para dirigir las solicitudes hacia index.html, permitiendo que la navegación de la aplicación funcione correctamente mediante Vue Router.
+
+- Plataforma de despliegue: Firebase Hosting
+
+- URL de la Web Application desplegada: [https://nutriapp-frontend.web.app](https://nutriapp-frontend.web.app)
+
+- Evidencias del despliegue:
+
+![Deploy-WebApp](assets/images/deploy-webapp.jpeg)
+
+---
+
+**Despliegue del Web Service**
+
+Durante el Sprint 3 se desarrolló la primera versión de los servicios REST de NutriApp Integral utilizando ASP.NET Core. El Web Service de Render requiere una base de datos en la nube, así que se eligió el servicio de Azure Database for MySQL para subirlo. Recordar que para ver la documentación interactiva del backend se utiliza Scalar. El backend mantiene disponible la documentación OpenAPI y Scalar en el entorno desplegado.
+
+- Repositorio utilizado para Render: [https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Backend-Platform](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Backend-Platform)
+
+- URL base del Web Service desplegado: [https://nutriapp-backend-api.onrender.com](https://nutriapp-backend-api.onrender.com)
+
+- Documentación Interactiva: [https://nutriapp-backend-api.onrender.com/scalar](https://nutriapp-backend-api.onrender.com/scalar)
+
+- Evidencias del despliegue:
+
+![Deploy-WebService-Settings](assets/images/deploy-webservice-settings.png)
+
+![Deploy-WebService-Env](assets/images/deploy-webservice-env.png)
+
+---
 
 #### 5.2.3.8. Team Collaboration Insights during Sprint
 
