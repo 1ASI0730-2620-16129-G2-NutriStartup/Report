@@ -2435,12 +2435,69 @@ Esta matriz permite establecer responsabilidades claras y facilitar la coordinac
 
 #### 5.2.4.3. Sprint Backlog 4
 
-Para esta sección se consideran los bounded context Nutrition y User Profile Management del Backend de nuestra aplicación.
+El Sprint Backlog 4 de NutriApp Integral se elaboró a partir del objetivo establecido durante la planificación del sprint: integrar la aplicación frontend con los servicios REST del backend, realizar pruebas de integración, corregir los errores identificados y preparar la versión final de la plataforma para su despliegue.
 
-**Sprint #:** Sprint 4
+Para organizar el trabajo, se seleccionó una historia técnica del Product Backlog correspondiente a la integración del frontend con el backend, con un total de 8 Story Points.
 
+Las actividades relacionadas fueron agrupadas en tareas con estimaciones de 4 y 8 horas, considerando las responsabilidades de cada integrante y los objetivos establecidos para esta iteración.
+
+**Evidencia del Board del Sprint 4**
+
+El tablero del Sprint 4 permite visualizar las tareas, sus responsables y sus respectivos estados de avance.
+
+| **User Story ID** | **User Story Title** | **Work-Item / Task ID** | **Work-Item / Task Title** | **Description** | **Estimation (Hours)** | **Assigned To** | **Status** |
+|---|---|---|---|---|---:|---|---|
+| TS-09 | Integración del frontend con el backend | T01 | Integrate authentication and user profiles | Configurar la conexión con la API REST e integrar la autenticación JWT, la gestión de perfiles y las pruebas correspondientes. | 8 | Ángel Trejo Espejo, Giordano Sebastian | To Verify |
+| TS-09 | Integración del frontend con el backend | T02 | Integrate progress monitoring services | Completar los servicios REST de registro de hábitos, alimentación y actividad física, incorporando persistencia e integración con el frontend. | 8 | Alcantara Baldeon, Poly Gabriel | To Verify |
+| TS-09 | Integración del frontend con el backend | T03 | Fix and validate progress monitoring integration | Corregir errores de integración, validar solicitudes HTTP, comprobar la autenticación, mejorar el historial y realizar pruebas de persistencia. | 4 | Alcantara Baldeon, Poly Gabriel | To Verify |
+| TS-09 | Integración del frontend con el backend | T04 | Integrate nutrition management services | Integrar los servicios REST correspondientes a planes nutricionales, planes de alimentación y recomendaciones. | 4 | Vilchez Vite, Gabriel Alejandro | To Verify |
+| TS-09 | Integración del frontend con el backend | T05 | Integrate and validate appointment management | Integrar los servicios de gestión de citas y verificar el funcionamiento de los flujos correspondientes. | 8 | Mendoza Vergara, Alejandro Franklin | To Verify |
+| TS-09 | Integración del frontend con el backend | T06 | Deploy and validate the integrated application | Configurar los entornos de producción, desplegar la aplicación integrada y verificar el funcionamiento de las principales funcionalidades. | 8 | Vilchez Vite, Gabriel Alejandro | To Verify |
+
+| **Aspecto** | **Detalle** |
+|---|---|
+| Sprint Goal | Integrar el frontend con el backend, realizar pruebas de integración, corregir errores y preparar el despliegue final de NutriApp Integral. |
+| Technical Stories incluidas | TS-09 |
+| Cantidad de Technical Stories | 1 |
+| Sum of Story Points | 8 Story Points |
+| Cantidad de Tasks | 6 |
+| Total de horas estimadas | 40 horas |
+| Herramienta de gestión | Trello |
 #### 5.2.4.4. Development Evidence for Sprint Review
 
+Durante el Sprint 4 de NutriApp Integral, el equipo se enfocó en la integración de la aplicación frontend desarrollada con Vue.js y los servicios REST implementados mediante ASP.NET Core.
+
+Los principales avances estuvieron relacionados con la configuración de la conexión al backend, la actualización de endpoints, la gestión de usuarios y roles, la configuración de políticas CORS, las migraciones de base de datos y la preparación del despliegue de la aplicación.
+
+A continuación, se presentan las principales evidencias de desarrollo registradas en los repositorios Frontend-Application y Backend-Platform durante esta iteración.
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Commited on (Date) |
+|---|---|---|---|---|---|
+| Frontend-Application | master | [3b45fee](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Frontend-Application/commit/3b45fee) | feat(nutrition): update endpoints | Updates the endpoints associated with nutrition management. | 2026-11-28 |
+| Backend-Platform | master | [0cb44e6](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Backend-Platform/commit/0cb44e6) | feat(nutrition): add SeedFoodRecommendationsCommand.cs and update other files | Adds support for initializing food recommendation data. | 2026-11-28 |
+| Backend-Platform | master | [978a857](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Backend-Platform/commit/978a857) | feat(nutrition): add SeedMealPlansCommand.cs and update other files | Adds support for initializing meal plan data. | 2026-11-28 |
+| Backend-Platform | master | [bc7994a](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Backend-Platform/commit/bc7994a) | chore: Restore migrations | Restores database migrations. | 2026-11-29 |
+| Backend-Platform | master | [6d58144](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Backend-Platform/commit/6d58144) | chore: fix migrate to Async | Updates the database migration process. | 2026-11-29 |
+| Backend-Platform | master | [48a8c9a](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Backend-Platform/commit/48a8c9a) | feat: add migration "AddIamUsers" | Adds a database migration for IAM users. | 2026-11-29 |
+| Backend-Platform | master | [4ec8a69](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Backend-Platform/commit/4ec8a69) | chore: add UseRequestAuthorization for token | Adds request authorization support using tokens. | 2026-11-29 |
+| Backend-Platform | master | [9d64915](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Backend-Platform/commit/9d64915) | chore: add CORS Policy | Adds a CORS policy for communication between frontend and backend. | 2026-11-30 |
+| Backend-Platform | master | [0567ca1](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Backend-Platform/commit/0567ca1) | feat(nutrition): update dates in NutritionPlanCommandService.cs | Updates date handling in the nutrition plan command service. | 2026-11-30 |
+| Backend-Platform | master | [0bc6e96](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Backend-Platform/commit/0bc6e96) | chore: add user roles | Adds user roles to the IAM context. | 2026-11-30 |
+| Backend-Platform | master | [e985698](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Backend-Platform/commit/e985698) | chore: add role in tokenservice | Incorporates user role information into the token service. | 2026-11-30 |
+| Backend-Platform | master | [d51e535](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Backend-Platform/commit/d51e535) | feat: add user role migration | Adds the database migration associated with user roles. | 2026-11-30 |
+| Backend-Platform | master | [b653811](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Backend-Platform/commit/b653811) | feat: add User and UserProfileManagement seeders | Adds seeders for users and user profile management. | 2026-11-30 |
+| Backend-Platform | master | [97346b7](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Backend-Platform/commit/97346b7) | chore: fix column "role" column type | Corrects the database column type associated with user roles. | 2026-11-30 |
+| Frontend-Application | master | [6027408](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Frontend-Application/commit/6027408) | chore: change api url to connect backend | Updates the API URL to establish communication with the backend. | 2026-11-30 |
+| Frontend-Application | master | [d948d92](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Frontend-Application/commit/d948d92) | fix: fixed experience_years to experienceYears name | Corrects the property naming used in frontend and backend communication. | 2026-11-30 |
+| Frontend-Application | master | [be394f2](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Frontend-Application/commit/be394f2) | chore: conect with backend | Updates the frontend configuration for backend integration. | 2026-11-30 |
+| Frontend-Application | master | [6e9cf43](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Frontend-Application/commit/6e9cf43) | chore: deploy | Registers changes related to the application deployment. | 2026-11-30 |
+
+**Repositorios de desarrollo:**
+
+- [Frontend-Application](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Frontend-Application)
+- [Backend-Platform](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Backend-Platform)
+
+Las evidencias presentadas permiten identificar los cambios realizados durante el Sprint 4 y mantener la trazabilidad de las actividades relacionadas con la integración, configuración y preparación del despliegue de NutriApp Integral.
 #### 5.2.4.5. Execution Evidence for Sprint Review
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
