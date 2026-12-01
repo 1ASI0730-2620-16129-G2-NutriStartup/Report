@@ -2054,6 +2054,8 @@ A continuación, se presentan capturas de lo implementado:
 
 <img src="assets/images/Execution2-3.png">
 
+<img src="assets/images/habitos-sprint3.png">
+
 <img src="assets/images/Execution2-4.png">
 
 <img src="assets/images/Execution2-5.png">
@@ -2282,15 +2284,6 @@ Las evidencias presentadas permiten identificar los cambios realizados durante e
 #### 5.2.3.5. Execution Evidence for Sprint Review
 
 Durante el Sprint 3 de NutriApp Integral, se desarrollaron y mejoraron funcionalidades orientadas al registro de hábitos, la definición de objetivos, el registro de alimentación y la actividad física. Estas funcionalidades permiten que los usuarios gestionen información relacionada con sus hábitos saludables y realicen un seguimiento de sus objetivos. Además de la primera versión del backend.
-
-**Vista de registro de hábitos**
-![Vista de registro de habitos](assets/images/registro-habitos-sprint3.png)
-
-**Historial de hábitos**
-![Historial de habitos](assets/images/habitos-sprint3.png)
-
-**Formulario con credenciales**
-![Formulario con credenciales](assets/images/formulario-sprint3.png)
 
 **Backend con Scalar**
 ![Backend con Scalar](assets/images/scalar-backend-sprint3.png)
