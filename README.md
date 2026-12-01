@@ -2583,7 +2583,123 @@ Finalmente, las apreciaciones recopiladas servirán como insumo para el registro
 
 ### 5.3.3. Evaluaciones según heurísticas
 
-A continuación, presentaremos las evaluaciones realizadas a la plataforma NutriApp Integral, tomando como referencia los principios heurísticos de usabilidad. Estas evaluaciones tienen como propósito identificar posibles problemas de usabilidad en la interfaz, analizar la facilidad de interacción con las diferentes funcionalidades y reconocer oportunidades de mejora que permitan ofrecer una experiencia más intuitiva, clara y eficiente para los usuarios.
+A continuación, se presentan las evaluaciones realizadas a la plataforma NutriApp Integral, tomando como referencia las diez heurísticas de usabilidad propuestas por Jakob Nielsen. Estas permiten analizar diferentes aspectos de la experiencia de usuario, como la claridad de la interfaz, la facilidad de navegación, la prevención de errores y la consistencia de los elementos visuales y funcionales.
+
+Para desarrollar esta evaluación, se consideraron las observaciones recopiladas durante las entrevistas de validación realizadas a representantes de los dos segmentos objetivo: personas que desean reducir su peso y nutricionistas que buscan generar ingresos adicionales. A partir de sus experiencias al explorar el Landing Page y los prototipos de la plataforma, se identificaron aspectos positivos y oportunidades de mejora que permitirán fortalecer la experiencia de uso.
+
+#### Evaluación de las diez heurísticas de usabilidad
+
+**1. Visibilidad del estado del sistema**
+
+Esta heurística establece que el sistema debe mantener informado al usuario sobre las acciones que realiza y los resultados obtenidos.
+
+Durante las entrevistas, Benjamin Peraltilla identificó la necesidad de mejorar las confirmaciones de registro, de manera que el usuario pueda reconocer cuándo una operación se ha completado correctamente. Por otro lado, Ian Figueroa destacó la importancia de recibir recordatorios que le permitan mantener la motivación y la constancia en sus hábitos saludables. Estas observaciones evidencian la necesidad de proporcionar información oportuna sobre las acciones realizadas y el seguimiento de los objetivos establecidos.
+
+Por ello, se recomienda incorporar mensajes de confirmación después de registrar o actualizar información, indicadores visuales del progreso y notificaciones o recordatorios que ayuden a los usuarios a mantenerse informados sobre sus actividades.
+
+**Evaluación:** Se identificó una oportunidad de mejora en la comunicación de los resultados de las acciones realizadas y en el seguimiento de las actividades y objetivos del usuario.
+
+**2. Correspondencia entre el sistema y el mundo real**
+
+Esta heurística plantea que la interfaz debe utilizar un lenguaje familiar para los usuarios y organizar la información de acuerdo con sus expectativas y necesidades.
+
+En términos generales, Aida Luján y Sofía Marisol López Ramírez consideraron que NutriApp Integral presenta una propuesta interesante y que la información de la landing page permite comprender las principales funcionalidades dirigidas tanto a los nutricionistas como a las personas que desean mejorar su salud. Asimismo, Aida recomendó ampliar los campos de evaluación nutricional para incluir información que forma parte de la práctica profesional, como peso, talla, circunferencia de cintura y resultados de laboratorio. También sugirió incorporar información sobre proteínas y lípidos en los planes nutricionales, además de las kilocalorías.
+
+Por su parte, Ian Figueroa manifestó que preferiría seguir un plan alimenticio flexible, con comidas fáciles de preparar y adaptadas a sus gustos y presupuesto. Esto evidencia la importancia de que las funcionalidades representen situaciones y necesidades habituales de los usuarios.
+
+**Evaluación:** La plataforma presenta una propuesta comprensible y relacionada con las necesidades de sus segmentos objetivo. Sin embargo, se recomienda ampliar la información nutricional y adaptar las funcionalidades a las preferencias y condiciones cotidianas de los usuarios.
+
+**3. Control y libertad del usuario**
+
+Esta heurística señala que los usuarios deben contar con opciones para corregir acciones realizadas por error y desplazarse por el sistema sin quedar atrapados en un proceso.
+
+Durante las entrevistas no se registraron observaciones específicas sobre la posibilidad de cancelar operaciones, regresar a secciones anteriores o deshacer acciones. Sin embargo, las dificultades que algunos participantes pueden experimentar al familiarizarse con la navegación evidencian la importancia de ofrecer una experiencia flexible que les permita desplazarse entre las diferentes secciones sin perder el control de sus actividades.
+
+Por ello, se recomienda que los formularios y procesos de registro permitan modificar la información antes de confirmar una operación y regresar a las secciones anteriores sin perder los datos ingresados.
+
+**Evaluación:** Se recomienda verificar que la plataforma proporcione mecanismos adecuados para modificar o cancelar acciones y mantener el control durante la navegación.
+
+**4. Consistencia y estándares**
+
+Esta heurística establece que los elementos, términos y comportamientos de la interfaz deben mantener una presentación uniforme para evitar confusiones.
+
+Benjamin Peraltilla identificó oportunidades de mejora en la navegación y en la organización de algunas secciones. Asimismo, Sofía Marisol López Ramírez señaló que inicialmente podría resultarle un poco difícil navegar por las diferentes secciones debido a su poca familiaridad con este tipo de sistemas, aunque considera que podría utilizarlas sin mayores inconvenientes después de familiarizarse con la plataforma.
+
+Por ello, resulta importante mantener criterios uniformes en la presentación de los formularios, botones, títulos, mensajes y opciones de navegación, tanto en la experiencia web como en la móvil. De esta manera, los usuarios podrán reconocer patrones de interacción y comprender con mayor facilidad cómo utilizar las funcionalidades disponibles.
+
+**Evaluación:** Se identificó la necesidad de revisar la organización y uniformidad de los elementos de la interfaz para facilitar el reconocimiento de las diferentes funcionalidades y reducir las dificultades iniciales de navegación.
+
+**5. Prevención de errores**
+
+Esta heurística propone diseñar las interfaces de manera que se reduzca la posibilidad de que los usuarios cometan errores durante sus interacciones.
+
+Las observaciones relacionadas con la claridad de los formularios, realizadas por Benjamin Peraltilla, permiten reconocer la importancia de proporcionar indicaciones precisas sobre los datos que deben ingresarse. En este sentido, se recomienda incorporar validaciones de campos obligatorios, formatos adecuados y restricciones para evitar el registro de información incompleta o incorrecta.
+
+Asimismo, considerando que Ian Figueroa manifestó interés en recibir recomendaciones personalizadas mediante inteligencia artificial, siempre que sean confiables y puedan complementarse con la orientación de un nutricionista, resulta importante que la plataforma presente información clara sobre las recomendaciones generadas y considere las preferencias y restricciones alimentarias registradas por el usuario.
+
+**Evaluación:** Se recomienda fortalecer las validaciones de los formularios y establecer mecanismos que permitan proporcionar recomendaciones coherentes con la información y las restricciones de cada usuario.
+
+**6. Reconocimiento antes que recuerdo**
+
+Esta heurística indica que el sistema debe presentar las opciones y la información necesaria para que los usuarios puedan reconocer cómo realizar una acción, sin depender de recordar instrucciones o procedimientos anteriores.
+
+La plataforma contempla diferentes funcionalidades relacionadas con el perfil personal, los objetivos nutricionales, las preferencias, las restricciones alimentarias y el seguimiento del progreso. Para facilitar su utilización, se recomienda presentar estas opciones de manera organizada, utilizando etiquetas descriptivas y agrupando las funcionalidades relacionadas.
+
+Por otro lado, Ian Figueroa destacó la importancia de visualizar su progreso mediante estadísticas, lo que permitiría reconocer sus avances y evaluar el cumplimiento de sus objetivos. Asimismo, Sofía Marisol López Ramírez señaló que podría necesitar un periodo inicial de familiarización para reconocer las diferentes secciones y funcionalidades de la plataforma.
+
+**Evaluación:** Se recomienda mejorar la organización y presentación de la información, incorporando elementos visuales que permitan reconocer fácilmente las opciones disponibles y consultar el progreso sin necesidad de recordar información previamente registrada.
+
+**7. Flexibilidad y eficiencia de uso**
+
+Esta heurística plantea que la plataforma debe permitir una interacción eficiente, adaptándose a las necesidades y experiencia de los diferentes tipos de usuarios.
+
+Durante las entrevistas se identificaron diversas oportunidades relacionadas con esta heurística. Ian Figueroa señaló que sus principales dificultades son la falta de tiempo, los cambios en sus horarios y la dificultad para mantener la constancia en sus hábitos saludables. Por ello, considera importante contar con planes alimenticios flexibles, comidas fáciles de preparar y recomendaciones adaptadas a sus gustos y presupuesto. También destacó la utilidad de una aplicación móvil sencilla que permita registrar hábitos, consultar estadísticas y recibir recordatorios.
+
+Por otro lado, Aida Luján y Sofía Marisol López Ramírez valoraron las herramientas dirigidas a los nutricionistas, especialmente aquellas relacionadas con la elaboración de planes nutricionales, el registro de consultas y el seguimiento de pacientes. Aida destacó la posibilidad de reutilizar planes existentes y adaptarlos a pacientes con condiciones similares, mientras que Sofía resaltó la posibilidad de captar nuevos pacientes mediante la plataforma.
+
+**Evaluación:** Se identificaron oportunidades para mejorar la flexibilidad de los planes alimenticios, facilitar el seguimiento de hábitos y optimizar las actividades de los nutricionistas mediante herramientas que reduzcan el tiempo dedicado a tareas administrativas.
+
+**8. Diseño estético y minimalista**
+
+Esta heurística establece que las interfaces deben presentar únicamente la información necesaria, evitando elementos que puedan generar distracciones o dificultar la comprensión.
+
+Benjamin Peraltilla señaló que algunas secciones podrían mejorar su organización, mientras que Aida Luján consideró que la navegación por el prototipo era sencilla, práctica e intuitiva. Asimismo, Sofía Marisol López Ramírez destacó el carácter didáctico de la propuesta y consideró que la plataforma presenta herramientas útiles para los profesionales de nutrición.
+
+A partir de estas observaciones, se recomienda mantener una distribución clara de los elementos, organizar la información por categorías y evitar la acumulación de contenido en una misma sección. Esto resulta especialmente importante en las funcionalidades relacionadas con la gestión de pacientes, los planes nutricionales y el seguimiento de los hábitos.
+
+**Evaluación:** La experiencia general fue valorada positivamente por los participantes, aunque se identificaron oportunidades para mejorar la organización y presentación de determinadas secciones.
+
+**9. Ayuda a los usuarios para reconocer, diagnosticar y recuperarse de errores**
+
+Esta heurística indica que los mensajes de error deben expresarse mediante un lenguaje comprensible, identificar el problema y orientar al usuario sobre cómo solucionarlo.
+
+Las observaciones de Benjamin Peraltilla relacionadas con la claridad de los formularios y las confirmaciones de registro permiten reconocer la importancia de mejorar la comunicación del sistema. Por ello, se recomienda presentar mensajes específicos cuando los datos ingresados sean incorrectos o estén incompletos, indicando qué información debe corregirse y cómo continuar con el proceso.
+
+Asimismo, considerando que algunos usuarios podrían experimentar dificultades iniciales para familiarizarse con la navegación, es importante que los mensajes y las indicaciones de la plataforma sean sencillos y permitan comprender cómo resolver las dificultades que puedan presentarse durante la interacción.
+
+**Evaluación:** Se recomienda fortalecer la presentación de mensajes de error y proporcionar indicaciones claras para facilitar la corrección de información y la continuidad de las actividades.
+
+**10. Ayuda y documentación**
+
+Esta heurística establece que el sistema debe proporcionar información de apoyo accesible y comprensible cuando los usuarios necesiten orientación para realizar alguna actividad.
+
+Durante las entrevistas, Sofía Marisol López Ramírez indicó que inicialmente podría resultarle un poco difícil navegar por las diferentes secciones debido a su poca familiaridad con este tipo de sistemas. Sin embargo, consideró que con la práctica podría utilizarlas sin mayores inconvenientes. Por otro lado, Ian Figueroa destacó la importancia de contar con una aplicación móvil sencilla que facilite el registro de hábitos y el seguimiento de sus objetivos.
+
+Estas observaciones evidencian la conveniencia de incorporar recursos de orientación que faciliten el aprendizaje y la familiarización con la plataforma. Por ello, se recomienda incluir indicaciones breves en los formularios, explicaciones sobre las principales funcionalidades y mensajes de ayuda contextual que orienten a los usuarios durante sus primeras interacciones.
+
+**Evaluación:** Se recomienda incorporar recursos de ayuda y orientación que faciliten la familiarización de los usuarios con las diferentes funcionalidades, especialmente durante sus primeras interacciones con la plataforma.
+
+#### Resumen de las evaluaciones
+
+A partir del análisis de las diez heurísticas de usabilidad y de las entrevistas realizadas a los representantes de ambos segmentos objetivo, se identificaron aspectos positivos y oportunidades de mejora en la experiencia de uso de NutriApp Integral.
+
+Entre los resultados favorables, los nutricionistas Aida Luján y Sofía Marisol López Ramírez destacaron la utilidad de las herramientas dirigidas a los profesionales, especialmente aquellas relacionadas con la elaboración de planes nutricionales, la gestión de pacientes, el registro de consultas y el seguimiento de sus avances. Asimismo, valoraron la posibilidad de que la plataforma facilite las actividades administrativas y contribuya a captar nuevos pacientes.
+
+Por otro lado, las entrevistas con Benjamin Peraltilla e Ian Figueroa permitieron identificar necesidades relacionadas con la facilidad de uso, la organización de las funcionalidades y la adaptación de la plataforma a las actividades cotidianas. Entre los aspectos más relevantes se encuentran la necesidad de contar con planes alimenticios flexibles, recomendaciones personalizadas y confiables, recordatorios, estadísticas de progreso y una experiencia móvil sencilla que facilite el mantenimiento de hábitos saludables.
+
+En cuanto a las oportunidades de mejora, se identificó la importancia de fortalecer la claridad de los formularios, las confirmaciones de registro, la navegación, la organización de las secciones y los mecanismos de ayuda. También se consideró necesario ampliar la información nutricional disponible para los profesionales, incorporando datos antropométricos, resultados de laboratorio y una descripción más completa de los componentes nutricionales de los planes.
+
+En conclusión, las evaluaciones permitieron reconocer que NutriApp Integral presenta funcionalidades relevantes para ambos segmentos objetivo y responde a necesidades identificadas durante el proceso de validación. No obstante, los comentarios recopilados evidencian la importancia de continuar mejorando la facilidad de uso, la personalización de las funcionalidades y la orientación proporcionada a los usuarios. Estas observaciones constituyen una referencia para realizar ajustes en la plataforma y fortalecer su eficiencia, accesibilidad y pertinencia.
 
 ## 5.4. Video About-the-Product
 
