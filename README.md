@@ -2433,6 +2433,22 @@ Esta matriz permite establecer responsabilidades claras y facilitar la coordinac
 
 **Leyenda:** L = Leader (líder responsable del aspecto); C = Collaborator (colaborador).
 
+#### 5.2.4.3. Sprint Backlog 4
+
+Para esta sección se consideran los bounded context Nutrition y User Profile Management del Backend de nuestra aplicación.
+
+**Sprint #:** Sprint 4
+
+#### 5.2.4.4. Development Evidence for Sprint Review
+
+#### 5.2.4.5. Execution Evidence for Sprint Review
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+
 ## 5.3. Validation Interviews
 
 En esta sección se presentan las entrevistas de validación realizadas con el propósito de evaluar la propuesta de NutriApp Integral y conocer la percepción de los usuarios potenciales respecto a las funcionalidades planteadas. A través de estas entrevistas, se busca recopilar opiniones, experiencias y sugerencias que permitan identificar si la solución responde adecuadamente a las necesidades y problemáticas previamente identificadas. Asimismo, la información obtenida servirá como base para reconocer oportunidades de mejora, ajustar las funcionalidades propuestas y fortalecer la pertinencia de la plataforma antes de continuar con su desarrollo.
