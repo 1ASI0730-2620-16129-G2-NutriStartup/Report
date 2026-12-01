@@ -172,6 +172,48 @@ informe durante esta etapa, identificando las contribuciones de cada integrante 
 
 <img src="assets/images/contributors3-2.png">
 
+### TB2: Contributions and Collaboration
+
+Durante la etapa TB2, los integrantes del equipo continuaron trabajando de manera colaborativa en la implementación, validación y documentación de NutriApp Integral. Las actividades estuvieron orientadas principalmente a completar los artefactos correspondientes al Sprint 3, iniciar y desarrollar la planificación del Sprint 4, actualizar las evidencias de implementación y ejecución, y mejorar diferentes secciones del informe final.
+
+Las contribuciones individuales permitieron mantener actualizado el proyecto y avanzar progresivamente en los entregables establecidos. A continuación, se describen los principales aportes realizados por cada integrante del equipo.
+
+**Poly Gabriel Alcantara Baldeon**
+* Incorporó el Sprint Backlog 3 al informe, documentando las actividades y tareas planificadas para dicha iteración.
+* Actualizó la sección Student Outcome y la sección Development Evidence for Sprint Review correspondiente al Sprint 3.
+* Actualizó las evidencias de ejecución de los Sprints 2 y 3, contribuyendo a mantener documentados los resultados de las actividades desarrolladas.
+* Revisó y actualizó las conclusiones de la sección Student Outcome.
+* Incorporó el Sprint Backlog 4, permitiendo continuar con la documentación de las actividades planificadas para la siguiente iteración.
+
+**Gabriel Alejandro Vilchez Vite**
+* Actualizó la sección de anexos del informe, incorporando los cambios correspondientes a los documentos complementarios.
+* Revisó y actualizó los Sprint Backlogs 2 y 3, así como la sección Student Outcome, y comenzó a desarrollar la documentación correspondiente al Sprint 4.
+* Elaboró el Sprint Planning 4 y la sección Aspect Leaders and Collaborators correspondiente a dicha iteración.
+* Actualizó los Sprint Planning de los sprints anteriores y las secciones Execution Evidence, con el propósito de mantener la coherencia y consistencia de la documentación.
+* Incorporó una nueva entrevista en la sección Validation Interviews.
+* Actualizó el Class Diagram, el Registro de Versiones del Informe y la sección Contributors and Collaboration.
+* Continuó con la actualización del Sprint Backlog 4, el Product Backlog 4 y los anexos del proyecto.
+
+**Giordano Sebastian Del Ángel Trejo Espejo**
+* Incorporó una nueva entrevista en la sección Validation Interviews, ampliando la información recopilada durante el proceso de validación de NutriApp Integral.
+* Actualizó la sección Student Outcome, contribuyendo a mantener documentados los resultados y avances relacionados con los objetivos de aprendizaje del equipo.
+* Realizó actualizaciones en las secciones correspondientes a los Sprints 3 y 4, apoyando la mejora y continuidad de la documentación de ambas iteraciones.
+
+**Alejandro Franklin Mendoza Vergara**
+* Incorporó la sección Services Documentation Evidence for Sprint Review correspondiente al Sprint 4, documentando las evidencias relacionadas con los servicios desarrollados durante dicha iteración.
+
+Durante esta etapa, el equipo mantuvo una distribución de responsabilidades que permitió avanzar paralelamente en diferentes partes del informe. Las contribuciones se complementaron mediante la actualización de los Sprint Backlogs, la planificación de nuevas iteraciones, la documentación de evidencias de desarrollo y ejecución, y la incorporación de información obtenida durante las entrevistas de validación.
+
+Asimismo, la participación de los integrantes en la actualización de las secciones Student Outcome y en la revisión de los artefactos de los sprints anteriores permitió mejorar la consistencia del informe y mantener alineada la documentación con el estado de desarrollo del producto.
+
+Finalmente, el Registro de Versiones del Informe permitió realizar un seguimiento de los cambios y aportes efectuados por cada integrante, proporcionando trazabilidad sobre las actividades realizadas durante TB2. En conjunto, estas contribuciones favorecieron la consolidación de NutriApp Integral y el avance hacia la entrega final del proyecto.
+
+**Evidencias de colaboración - TB2:**
+
+<img src="assets/images/contributors4-1.png">
+
+<img src="assets/images/contributors4-2.png">
+
 ## Contenido
 
 ### Tabla de contenidos
