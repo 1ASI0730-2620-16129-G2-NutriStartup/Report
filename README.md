@@ -2054,37 +2054,24 @@ A continuación, se presentan las evidencias de ejecución
 correspondientes a las funcionalidades desarrolladas
 durante esta iteración.
 
+A continuación, se presentan capturas de lo implementado:
+
 ![Evidencia de ejecución 1](assets/images/Execution2-1.png)
 
 ![Evidencia de ejecución 2](assets/images/Execution2-2.png)
 
 ![Evidencia de ejecución 3](assets/images/Execution2-3.png)
 
+<img src="assets/images/habitos-sprint3.png">
+
 ![Evidencia de ejecución 4](assets/images/Execution2-4.png)
 
 ![Evidencia de ejecución 5](assets/images/Execution2-5.png)
 
-A continuación, se presentan capturas de lo implementado:
-
-<img src="assets/images/Execution2-1.png">
-
-<img src="assets/images/Execution2-2.png">
-
-<img src="assets/images/Execution2-3.png">
-
-<img src="assets/images/habitos-sprint3.png">
-
-<img src="assets/images/Execution2-4.png">
-
-<img src="assets/images/Execution2-5.png">
-
-<img src="assets/images/Execution2-6.png">
-
-<img src="assets/images/Execution2-7.png">
-
 ![Evidencia de ejecución 6](assets/images/Execution2-6.png)
 
 ![Evidencia de ejecución 7](assets/images/Execution2-7.png)
+
 #### 5.2.2.6. Services Documentation Evidence for Sprint Review
 
 En este Sprint no se consumió el RESTful Web API definitivo de NutriApp Integral, ya que su desarrollo corresponde a otro componente de la arquitectura y estaba previsto para sprints posteriores (TS-01 a TS-08). En su lugar, la aplicación frontend consume un **Mock API** implementado con `json-server`, cuyos datos se definen en `db.json` y cuyas rutas se estandarizan en `routes.json`. De esta forma, el cliente trabaja con la misma estructura de endpoints que luego expondrá el backend, y cada bounded context accede a su recurso mediante las clases `BaseApi` y `BaseEndpoint` del Shared BC.
@@ -2310,12 +2297,6 @@ En esta iteración, se trabajaron funcionalidades relacionadas con la definició
 
 A continuación, se presentan las evidencias de ejecución correspondientes a este sprint.
 
-**Historial de hábitos saludables**
-
-Esta interfaz permite al usuario consultar sus registros de alimentación y actividad física, visualizar las cantidades registradas y filtrar la información mediante un rango de fechas.
-
-![Historial de hábitos saludables](https://raw.githubusercontent.com/1ASI0730-2620-16129-G2-NutriStartup/Report/master/assets/images/habitos-sprint3.png)
-
 **Ejecución del backend mediante Scalar**
 
 Durante este sprint se implementó la primera versión de la API REST utilizando ASP.NET Core. Mediante Scalar se pueden visualizar los endpoints disponibles y consultar las operaciones correspondientes a los diferentes módulos de la aplicación.
@@ -2327,14 +2308,6 @@ Durante este sprint se implementó la primera versión de la API REST utilizando
 Como evidencia complementaria, se presenta el video de demostración de las funcionalidades desarrolladas durante esta iteración.
 
 [Ver video de demostración del Sprint 3](https://youtu.be/gneEDEEq9ow)
-
-Las evidencias presentadas permiten apreciar el avance funcional de NutriApp Integral, tanto en el frontend como en el desarrollo de los servicios REST del backend.
-**Backend con Scalar**
-![Backend con Scalar](assets/images/scalar-backend-sprint3.png)
-
-**Video de demostracion del Sprint 3**
-
-[Sprint 3 video](https://youtu.be/gneEDEEq9ow)
 
 #### 5.2.3.6. Services Documentation Evidence for Sprint Review
 
