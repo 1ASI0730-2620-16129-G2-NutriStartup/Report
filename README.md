@@ -2561,9 +2561,9 @@ En este video presentaremos NutriApp Integral, una solución digital diseñada p
 
 A lo largo de esta presentación, conoceremos las principales funcionalidades de la plataforma, su propuesta de valor y cómo busca facilitar tanto la gestión de los nutricionistas como el seguimiento de los usuarios que desean mejorar su alimentación y calidad de vida.
 
-| **URL**                                                                                                                                                                                                                                                                                                                               | **Inicio** | **Duración** |
-|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|--------------|
-| [Ver video](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202416903_upc_edu_pe/IQDowzeFDDOXSpSWSXLT4OmzAQUN3CkcBhdab4ZJ3wKkB08?e=Q7Wa4g&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)  | 00:00      | 02:46 min    |
+| **URL**                                                                 | **Inicio** | **Duración** |
+|-------------------------------------------------------------------------|------------|--------------|
+| [Ver video: https://youtu.be/8bxZYfmPpPg](https://youtu.be/8bxZYfmPpPg) | 00:00      | 02:46 min    |
 
 ![Video About The Product](assets/images/About-the-Product.png)
 
