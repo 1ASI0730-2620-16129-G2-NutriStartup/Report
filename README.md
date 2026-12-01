@@ -2473,7 +2473,68 @@ A continuación, se presentan las principales evidencias de desarrollo registrad
 Las evidencias presentadas permiten identificar los cambios realizados durante el Sprint 4 y mantener la trazabilidad de las actividades relacionadas con la integración, configuración y preparación del despliegue de NutriApp Integral.
 #### 5.2.4.5. Execution Evidence for Sprint Review
 
+
+
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+Durante el Sprint 4 se consolidaron los servicios REST del backend de NutriApp Integral y se publicó su documentación interactiva en el entorno desplegado. Los servicios están desarrollados con ASP.NET Core, utilizan rutas versionadas bajo el prefijo `/api/v1` y se documentan mediante OpenAPI y Scalar. En esta iteración, además, se incorporaron la autenticación mediante token con manejo de roles y la política CORS necesaria para que el frontend consuma la API.
+
+| Elemento | URL |
+|---|---|
+| URL base del backend desplegado | `https://nutriapp-backend-api.onrender.com` |
+| Documentación interactiva de Scalar (desplegada) | `https://nutriapp-backend-api.onrender.com/Scalar/` |
+| URL base local de la API | `https://localhost:7013` |
+| Documentación interactiva de Scalar (local) | `https://localhost:7013/scalar/v1` |
+| Documento OpenAPI en formato JSON (local) | `https://localhost:7013/openapi/v1.json` |
+| Aplicación frontend que consume la API | https://nutriapp-frontend.web.app/ |
+| Repositorio del backend | https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Backend-Platform |
+
+**Autenticación, autorización y CORS**
+
+* **Autenticación:** el backend genera un token de autenticación (JWT) al iniciar sesión. A partir de este sprint, el token incorpora el rol del usuario (commit `e985698`), almacenado en la base de datos mediante la migración de roles (commits `0bc6e96`, `d51e535` y `97346b7`).
+* **Autorización:** las solicitudes se validan a partir del token recibido (commit `4ec8a69`).
+* **CORS:** se configuró una política que permite la comunicación entre el frontend y el backend (commit `9d64915`).
+
+**Endpoints**
+
+La siguiente tabla recoge los endpoints documentados en Scalar durante el Sprint 3 para los bounded contexts User Profile Management, Progress Monitoring y Nutrition.
+
+| Bounded Context / recurso | Método HTTP | Endpoint | Parámetros principales y descripción |
+|---|---|---|---|
+| User Profile Management – Patient Profiles | GET | `/api/v1/user_profiles?user_id={user_id}` | Recibe `user_id` como parámetro de consulta y permite recuperar el perfil asociado al usuario. |
+| User Profile Management – Patient Profiles | GET | `/api/v1/user_profiles/{id}` | Recibe `id` como parámetro de ruta y recupera un perfil por su identificador. |
+| User Profile Management – Patient Profiles | POST | `/api/v1/user_profiles` | Recibe un objeto JSON con los datos del paciente y registra un perfil. |
+| User Profile Management – Patient Profiles | PUT | `/api/v1/user_profiles/{id}` | Recibe `id` y un objeto JSON con los datos actualizados del perfil. |
+| User Profile Management – Goals | GET | `/api/v1/goals?user_profile_id={userProfileId}` | Recibe `user_profile_id` y devuelve los objetivos asociados al perfil indicado. |
+| User Profile Management – Goals | GET | `/api/v1/goals/{id}` | Recupera un objetivo específico mediante su identificador. |
+| User Profile Management – Goals | POST | `/api/v1/goals` | Recibe los datos del objetivo, incluidos el tipo, el peso objetivo, la fecha y el estado, y registra el nuevo recurso. |
+| User Profile Management – Goals | PUT | `/api/v1/goals/{id}` | Recibe el identificador del objetivo y los datos que se desean actualizar. |
+| User Profile Management – Goals | DELETE | `/api/v1/goals/{id}` | Elimina el objetivo identificado por `id`. |
+| Progress Monitoring – Progress Entries | GET | `/api/v1/progress-entries?userId={userId}` | Recibe `userId` y devuelve los registros de progreso del usuario, ordenados por fecha. |
+| Progress Monitoring – Progress Entries | GET | `/api/v1/progress-entries/{id}` | Recupera un registro de progreso específico. |
+| Progress Monitoring – Progress Entries | GET | `/api/v1/progress-entries/summary?userId={userId}` | Devuelve un resumen de la evolución del usuario, incluyendo peso inicial, peso actual, variación y valores mínimo y máximo. |
+| Progress Monitoring – Progress Entries | POST | `/api/v1/progress-entries` | Recibe los datos de un registro de progreso físico, como usuario, fecha, peso y medidas corporales opcionales. |
+| Progress Monitoring – Progress Entries | PUT | `/api/v1/progress-entries/{id}` | Actualiza la fecha, las medidas corporales y las notas de un registro existente. |
+| Progress Monitoring – Progress Entries | DELETE | `/api/v1/progress-entries/{id}` | Elimina el registro de progreso indicado. |
+| Nutrition – Nutrition Plans | GET | `/api/v1/nutrition-plans` | Recupera los planes nutricionales disponibles. |
+| Nutrition – Nutrition Plans | GET | `/api/v1/nutrition-plans/{nutritionPlanId}` | Recupera un plan nutricional específico mediante su identificador. |
+| Nutrition – Nutrition Plans | POST | `/api/v1/nutrition-plans` | Recibe los datos de un plan nutricional y registra un nuevo plan. |
+| Nutrition – Meal Plans | GET | `/api/v1/meal-plans` | Recupera los planes de comida disponibles. |
+| Nutrition – Meal Plans | GET | `/api/v1/meal-plans/{mealPlanId}` | Recupera un plan de comida específico. |
+| Nutrition – Meal Plans | POST | `/api/v1/meal-plans` | Recibe el identificador del plan nutricional asociado, el tipo de comida, la descripción y las calorías. |
+| Nutrition – Meal Plans | GET | `/api/v1/nutrition-plans/{nutritionPlanId}/meal-plans` | Recupera los planes de comida asociados a un plan nutricional específico. |
+| Nutrition – Food Recommendations | GET | `/api/v1/food-recommendations` | Recupera las recomendaciones alimentarias disponibles. |
+| Nutrition – Food Recommendations | GET | `/api/v1/food-recommendations/{foodRecommendationId}` | Recupera una recomendación alimentaria específica. |
+| Nutrition – Food Recommendations | POST | `/api/v1/food-recommendations` | Recibe el identificador del plan de comida, el alimento recomendado, la porción y su información nutricional. |
+| Nutrition – Food Recommendations | GET | `/api/v1/meal-plans/{mealPlanId}/food-recommendations` | Recupera las recomendaciones alimentarias correspondientes a un plan de comida específico. |
+
+
+**Códigos de respuesta**
+
+Los códigos de respuesta esperados se definieron en los criterios de aceptación de las historias técnicas de la API (TS-01 a TS-08): `201 Created` al registrar un recurso, `200 OK` al consultarlo o actualizarlo, `400 Bad Request` cuando los datos son incompletos o inválidos, `403 Forbidden` cuando el usuario no está autorizado y `404 Not Found` cuando el recurso no existe.
+
+
+
 
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
 
