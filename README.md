@@ -1530,23 +1530,23 @@ A continuación, presentaremos la estructura interna de los componentes que conf
 
 #### Backend Diagrams
 
-* **Shared BC:**
+* **Shared BC:** Agrupa las interfaces y componentes de infraestructura reutilizados por los distintos bounded contexts del backend. Incluye **IBaseRepository** y **BaseRepository** como elementos base para las operaciones de persistencia de las entidades, junto con **IUnitOfWork** como mecanismo para coordinar y confirmar las transacciones realizadas sobre la base de datos mediante **AppDbContext**.
 
 <img src="assets/images/shared-backend.png">
 
-* **IAM BC:**
+* **IAM BC:** Gestiona la identidad y el acceso de los usuarios a la plataforma. Incluye las funcionalidades de registro, autenticación y autorización, permitiendo controlar el acceso a los recursos protegidos.
 
 <img src="assets/images/iam-backend.png">
 
-* **User Profile Managment BC:**
+* **User Profile Management BC:** Gestiona la información personal y las preferencias de los usuarios mediante las entidades **UserProfile**, **Goal**, **Preference** y **Restriction**. Centraliza los datos necesarios para personalizar la experiencia y adaptar las funcionalidades de la plataforma a las características y necesidades de cada usuario.
 
 <img src="assets/images/user-profile-backend.png">
 
-* **Nutrition Plan Managment BC:**
+* **Nutrition Plan Management BC:** Gestiona la planificación nutricional mediante la creación y administración de **NutritionPlan**, **MealPlan** y **FoodRecommendation**. Permite organizar los planes nutricionales, definir sus comidas y registrar recomendaciones alimenticias asociadas a cada una, manteniendo la relación entre estos elementos.
 
 <img src="assets/images/nutrition-backend.png">
 
-* **Progress Monitoring BC:**
+* **Progress Monitoring BC:** Gestiona el seguimiento de la evolución física de los usuarios mediante **ProgressEntry**, que almacena registros de peso, porcentaje de grasa corporal y medidas de cintura. Incluye funcionalidades para consultar el historial de registros y obtener resúmenes que permiten analizar los cambios en el progreso.
 
 <img src="assets/images/progress-monitoring-backend.png">
 
