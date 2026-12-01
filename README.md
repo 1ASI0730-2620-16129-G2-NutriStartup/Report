@@ -2560,8 +2560,6 @@ La siguiente tabla recoge los endpoints documentados en Scalar durante el Sprint
 Los códigos de respuesta esperados se definieron en los criterios de aceptación de las historias técnicas de la API (TS-01 a TS-08): `201 Created` al registrar un recurso, `200 OK` al consultarlo o actualizarlo, `400 Bad Request` cuando los datos son incompletos o inválidos, `403 Forbidden` cuando el usuario no está autorizado y `404 Not Found` cuando el recurso no existe.
 
 
-
-
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
