@@ -2618,7 +2618,103 @@ Los códigos de respuesta esperados se definieron en los criterios de aceptació
 
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
 
+Se realizaron los respectivos despliegues de la plataforma, facilitando la comunicación entre el FrontEnd y los servicios REST del BackEnd. Para ello se trabajaron con servicios de despliegue en la nube, considerando el despliegue de la LandingPage y Web Application en Firebase Hosting y el Web Service en Render, este último usando una base de datos también desplegada en la nube con Azure Database for MySQL.
+
+**Despliegue de la Landing Page**
+
+Esta página permite presentar la propuesta de valor de NutriApp Integral, sus principales funcionalidades y la información dirigida a los visitantes interesados en conocer la solución.
+
+- URL de la Landing Page desplegada: [https://nutriapp-integral-landingpage.firebaseapp.com](https://nutriapp-integral-landingpage.firebaseapp.com)
+
+- Evidencias del despliegue:
+
+![Deploy-LandingPage](assets/images/deploy-landingpage.jpeg)
+
+---
+
+**Despliegue de la Web Application**
+
+La aplicación frontend de NutriApp Integral, desarrollada utilizando Vue.js y Vite, fue desplegada mediante Firebase Hosting.
+
+- URL de la Web Application desplegada: [https://nutriapp-frontend.web.app](https://nutriapp-frontend.web.app)
+
+- Evidencias del despliegue:
+
+![Deploy-WebApp](assets/images/deploy-webapp.jpeg)
+
+---
+
+**Despliegue del Web Service**
+
+El backend de NutriApp Integral fue publicado mediante Render, utilizando una configuración basada en Docker para construir y ejecutar la aplicación ASP.NET Core. El Web Service de Render requiere una base de datos en la nube, así que se eligió el servicio de Azure Database for MySQL para subirlo. Recordar que para ver la documentación interactiva del backend se utiliza Scalar. El backend mantiene disponible la documentación OpenAPI y Scalar en el entorno desplegado, también incorpora política CORS para permitir la comunicación con la aplicación frontend.
+
+- URL base del Web Service desplegado: [https://nutriapp-backend-api.onrender.com](https://nutriapp-backend-api.onrender.com)
+- Documentación Interactiva: [https://nutriapp-backend-api.onrender.com/scalar](https://nutriapp-backend-api.onrender.com/scalar)
+
+- Evidencias del despliegue:
+
+![Deploy-WebService-Settings](assets/images/deploy-webservice-settings.png)
+
+![Deploy-WebService-Env](assets/images/deploy-webservice-env.png)
+
+![Deploy-WebService-History](assets/images/deploy-webservice-history.png)
+
+![Deploy-WebService-Deploy](assets/images/deploy-webservice-deploy.png)
+
+---
+
 #### 5.2.4.8. Team Collaboration Insights during Sprint
+
+Para facilitar el desarrollo, se distribuyeron responsabilidades entre los integrantes que trabajaron directamente en cada uno de sus Bounded Contexts respectivos.
+
+**Contribuciones de los integrantes**
+
+- Nutrition BC:
+
+En el repositorio Backend-Platform, Gabriel Alejandro Vilchez Vite realizó modificaciones relacionadas con la inicialización y administración de los recursos del Bounded Context Nutrition. Entre los principales cambios se encuentran la incorporación de comandos para inicializar planes nutricionales, planes de comida y recomendaciones alimentarias, así como la implementación y actualización de operaciones para modificar y eliminar dichos recursos.
+
+En el repositorio Frontend-Application se actualizaron los endpoints relacionados con Nutrition y se realizaron modificaciones en la configuración de conexión con el backend desplegado. Asimismo, se incorporaron los archivos de configuración relacionados con Firebase Hosting.
+
+Entre las evidencias principales se encuentran los commits:
+
+Backend-Platform: 
+
+- ff8097c: [https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Backend-Platform/commit/ff8097c](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Backend-Platform/commit/ff8097c)
+- 978a857: [https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Backend-Platform/commit/978a857](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Backend-Platform/commit/978a857)
+- 0cb44e6: [https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Backend-Platform/commit/0cb44e6](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Backend-Platform/commit/0cb44e6)
+- 19728ba: [https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Backend-Platform/commit/19728ba](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Backend-Platform/commit/19728ba)
+- c4ecf45: [https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Backend-Platform/commit/c4ecf45](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Backend-Platform/commit/c4ecf45])
+- 9e9bf2a: [https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Backend-Platform/commit/9e9bf2a](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Backend-Platform/commit/9e9bf2a)
+- 0567ca1: [https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Backend-Platform/commit/0567ca1](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Backend-Platform/commit/0567ca1)
+
+Frontend-Application: 
+
+- 3b45fee: [https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Frontend-Application/commit/3b45fee](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Frontend-Application/commit/3b45fee)
+- be394f2: [https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Frontend-Application/commit/be394f2](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Frontend-Application/commit/be394f2)
+- 6e9cf43: [https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Frontend-Application/commit/6e9cf43](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Frontend-Application/commit/6e9cf43)
+
+
+- UserProfileManagement BC:
+
+En el repositorio Backend-Platform, Giordano Sebastian Del Ángel Trejo Espejo participó en la integración de los componentes correspondientes a UserProfileManagement y en la incorporación de los datos iniciales utilizados por este contexto, el trabajo se concentró especialmente en la integración de los servicios backend con la aplicación frontend. Para ello, se actualizaron las rutas de los endpoints, se adecuaron los nombres de las propiedades intercambiadas entre ambos componentes y se realizaron correcciones en los métodos utilizados para guardar la información de los perfiles de los usuarios. Estos cambios permitieron concretar la comunicación entre el frontend y los recursos relacionados con los perfiles de pacientes, metas, preferencias, restricciones y perfiles de nutricionistas.
+
+Entre las evidencias principales se encuentran los commits:
+
+Backend-Platform:
+
+- b653811: [https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Backend-Platform/commit/b653811](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Backend-Platform/commit/b653811)
+
+Frontend-Application:
+
+- 6027408: [https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Frontend-Application/commit/6027408](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Frontend-Application/commit/6027408)
+- d948d92: [https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Frontend-Application/commit/d948d92](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Frontend-Application/commit/d948d92)
+- 9e89766: [https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Frontend-Application/commit/9e89766](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Frontend-Application/commit/9e89766)
+- 7481311: [https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Frontend-Application/commit/7481311](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Frontend-Application/commit/7481311)
+
+
+**Evidencia de colaboración en GitHub**
+
+![Insights-Sprint4](assets/images/Insights-Sprint4.png)
 
 ## 5.3. Validation Interviews
 
