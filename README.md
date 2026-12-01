@@ -2487,8 +2487,8 @@ A continuación, se presentan las principales evidencias de desarrollo registrad
 
 **Repositorios de desarrollo:**
 
-- [Frontend-Application](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Frontend-Application)
-- [Backend-Platform](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Backend-Platform)
+- Frontend-Application: [https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Frontend-Application](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Frontend-Application)
+- Backend-Platform: [https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Backend-Platform](https://github.com/1ASI0730-2620-16129-G2-NutriStartup/Backend-Platform)
 
 Las evidencias presentadas permiten identificar los cambios realizados durante el Sprint 4 y mantener la trazabilidad de las actividades relacionadas con la integración, configuración y preparación del despliegue de NutriApp Integral.
 #### 5.2.4.5. Execution Evidence for Sprint Review
