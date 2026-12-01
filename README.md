@@ -2045,6 +2045,25 @@ Durante el Sprint 2, el equipo avanzó en la implementación de la aplicación f
 #### 5.2.2.5. Execution Evidence for Sprint Review
 
 En esta sección se presentan las evidencias de ejecución correspondientes al Sprint 2 de NutriApp Integral, con el propósito de mostrar los avances y resultados obtenidos durante esta iteración. Estas evidencias permiten visualizar el funcionamiento de las funcionalidades desarrolladas, así como verificar el cumplimiento de las User Stories seleccionadas para el sprint. Asimismo, constituyen un respaldo para la revisión del incremento del producto, facilitando la evaluación del trabajo realizado por el equipo e identificando los aspectos que pueden mejorarse en las siguientes iteraciones.
+#### 5.2.2.5. Execution Evidence for Sprint Review
+
+Durante el Sprint 2 de NutriApp Integral, se implementaron
+las principales funcionalidades de la aplicación web
+utilizando Vue.js y JSON Server.
+
+A continuación, se presentan las evidencias de ejecución
+correspondientes a las funcionalidades desarrolladas
+durante esta iteración.
+
+![Evidencia de ejecución 1](assets/images/Execution2-1.png)
+
+![Evidencia de ejecución 2](assets/images/Execution2-2.png)
+
+![Evidencia de ejecución 3](assets/images/Execution2-3.png)
+
+![Evidencia de ejecución 4](assets/images/Execution2-4.png)
+
+![Evidencia de ejecución 5](assets/images/Execution2-5.png)
 
 A continuación, se presentan capturas de lo implementado:
 
@@ -2064,6 +2083,9 @@ A continuación, se presentan capturas de lo implementado:
 
 <img src="assets/images/Execution2-7.png">
 
+![Evidencia de ejecución 6](assets/images/Execution2-6.png)
+
+![Evidencia de ejecución 7](assets/images/Execution2-7.png)
 #### 5.2.2.6. Services Documentation Evidence for Sprint Review
 
 En este Sprint no se consumió el RESTful Web API definitivo de NutriApp Integral, ya que su desarrollo corresponde a otro componente de la arquitectura y estaba previsto para sprints posteriores (TS-01 a TS-08). En su lugar, la aplicación frontend consume un **Mock API** implementado con `json-server`, cuyos datos se definen en `db.json` y cuyas rutas se estandarizan en `routes.json`. De esta forma, el cliente trabaja con la misma estructura de endpoints que luego expondrá el backend, y cada bounded context accede a su recurso mediante las clases `BaseApi` y `BaseEndpoint` del Shared BC.
