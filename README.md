@@ -163,6 +163,12 @@ En conjunto, estas contribuciones permitieron avanzar en diferentes aspectos del
 
 informe durante esta etapa, identificando las contribuciones de cada integrante y manteniendo un historial organizado de las actualizaciones realizadas. De esta manera, el trabajo colaborativo durante la AV2 contribuyó al fortalecimiento de la documentación y al seguimiento del desarrollo progresivo de la solución.
 
+**Evidencias de colaboración - AV2:**
+
+<img src="assets/images/contributors3-1.png">
+
+<img src="assets/images/contributors3-2.png">
+
 ## Contenido
 
 ### Tabla de contenidos
