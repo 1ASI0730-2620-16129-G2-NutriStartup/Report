@@ -106,6 +106,9 @@
 | 46.0| 30/11/2026| Giordano Sebastian Del Ángel Trejo Espejo| Se añadió una entrevista a la sección de Validation Interview y se actualizó el student outcome.|
 | 47.0| 30/11/2026| Gabriel Alejandro Vilchez Vite| Se agrego el Sprint Planning 4 y la sección de Aspect Leaders and Collaborators del Sprint 4, además se actualizó los anteriores Sprint Planning y ñps Execution Evidence. Yambién se añadio un nuevo validation interview. |
 | 48.0 | 30/11/2026| Poly Gabriel Alcantara Baldeon| Se actualizó el Execution Evidence for Sprint 2 y 3 y las conclusiones del student outcome, además se añadió el Sprint Backlog 4.|
+| 49.0| 01/12/2026| Gabriel Alejandro Vilchez Vite| Se actualizó la sección de Class Diagram, Registro de Versiones del Informe, Contributors and Collaboration, Sprint Backlog 4, Product Backlog 4 y Anexos.|
+| 51.0| 01/12/2026| Alejandro Franklin Mendoza Vergara| Se añadió la sección de Services Documentation Evidence for Sprint Review del Sprint 4. |
+| 52.0| 01/12/2026| Giordano Sebastian Del Ángel Trejo Espejo| Se actualizó el Sprint 3 y 4.|
 
 ## Project Report Collaboration Insights
 
