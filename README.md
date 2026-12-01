@@ -2463,16 +2463,20 @@ Las actividades relacionadas fueron agrupadas en tareas con estimaciones de 4 y 
 
 **Evidencia del Board del Sprint 4**
 
+<img src="assets/images/Sprint_Backlog_4.png">
+
+**URL público del Board:** https://trello.com/b/9VSAcj9c/sprint-backlog-4
+
 El tablero del Sprint 4 permite visualizar las tareas, sus responsables y sus respectivos estados de avance.
 
 | **User Story ID** | **User Story Title** | **Work-Item / Task ID** | **Work-Item / Task Title** | **Description** | **Estimation (Hours)** | **Assigned To** | **Status** |
 |---|---|---|---|---|---:|---|---|
-| TS-09 | Integración del frontend con el backend | T01 | Integrate authentication and user profiles | Configurar la conexión con la API REST e integrar la autenticación JWT, la gestión de perfiles y las pruebas correspondientes. | 8 | Ángel Trejo Espejo, Giordano Sebastian | To Verify |
-| TS-09 | Integración del frontend con el backend | T02 | Integrate progress monitoring services | Completar los servicios REST de registro de hábitos, alimentación y actividad física, incorporando persistencia e integración con el frontend. | 8 | Alcantara Baldeon, Poly Gabriel | To Verify |
-| TS-09 | Integración del frontend con el backend | T03 | Fix and validate progress monitoring integration | Corregir errores de integración, validar solicitudes HTTP, comprobar la autenticación, mejorar el historial y realizar pruebas de persistencia. | 4 | Alcantara Baldeon, Poly Gabriel | To Verify |
-| TS-09 | Integración del frontend con el backend | T04 | Integrate nutrition management services | Integrar los servicios REST correspondientes a planes nutricionales, planes de alimentación y recomendaciones. | 4 | Vilchez Vite, Gabriel Alejandro | To Verify |
-| TS-09 | Integración del frontend con el backend | T05 | Integrate and validate appointment management | Integrar los servicios de gestión de citas y verificar el funcionamiento de los flujos correspondientes. | 8 | Mendoza Vergara, Alejandro Franklin | To Verify |
-| TS-09 | Integración del frontend con el backend | T06 | Deploy and validate the integrated application | Configurar los entornos de producción, desplegar la aplicación integrada y verificar el funcionamiento de las principales funcionalidades. | 8 | Vilchez Vite, Gabriel Alejandro | To Verify |
+| TS-09 | Integración del frontend con el backend | T01 | Integrate authentication and user profiles | Configurar la conexión con la API REST e integrar la autenticación JWT, la gestión de perfiles y las pruebas correspondientes. |1.50 | Ángel Trejo Espejo, Giordano Sebastian | To Verify |
+| TS-09 | Integración del frontend con el backend | T02 | Integrate progress monitoring services | Completar los servicios REST de registro de hábitos, alimentación y actividad física, incorporando persistencia e integración con el frontend. |1.50 | Alcantara Baldeon, Poly Gabriel | To Verify |
+| TS-09 | Integración del frontend con el backend | T03 | Fix and validate progress monitoring integration | Corregir errores de integración, validar solicitudes HTTP, comprobar la autenticación, mejorar el historial y realizar pruebas de persistencia. | 1.00 | Alcantara Baldeon, Poly Gabriel | To Verify |
+| TS-09 | Integración del frontend con el backend | T04 | Integrate nutrition management services | Integrar los servicios REST correspondientes a planes nutricionales, planes de alimentación y recomendaciones. | 1.00 | Vilchez Vite, Gabriel Alejandro | To Verify |
+| TS-09 | Integración del frontend con el backend | T05 | Integrate and validate appointment management | Integrar los servicios de gestión de citas y verificar el funcionamiento de los flujos correspondientes. | 1.50 | Mendoza Vergara, Alejandro Franklin | To Verify |
+| TS-09 | Integración del frontend con el backend | T06 | Deploy and validate the integrated application | Configurar los entornos de producción, desplegar la aplicación integrada y verificar el funcionamiento de las principales funcionalidades. | 1.50 | Vilchez Vite, Gabriel Alejandro | To Verify |
 
 | **Aspecto** | **Detalle** |
 |---|---|
@@ -2481,8 +2485,9 @@ El tablero del Sprint 4 permite visualizar las tareas, sus responsables y sus re
 | Cantidad de Technical Stories | 1 |
 | Sum of Story Points | 8 Story Points |
 | Cantidad de Tasks | 6 |
-| Total de horas estimadas | 40 horas |
+| Total de horas estimadas | 8 horas |
 | Herramienta de gestión | Trello |
+
 #### 5.2.4.4. Development Evidence for Sprint Review
 
 Durante el Sprint 4 de NutriApp Integral, el equipo se enfocó en la integración de la aplicación frontend desarrollada con Vue.js y los servicios REST implementados mediante ASP.NET Core.
