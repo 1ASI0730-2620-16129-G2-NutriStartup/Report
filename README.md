@@ -2045,7 +2045,6 @@ Durante el Sprint 2, el equipo avanzó en la implementación de la aplicación f
 #### 5.2.2.5. Execution Evidence for Sprint Review
 
 En esta sección se presentan las evidencias de ejecución correspondientes al Sprint 2 de NutriApp Integral, con el propósito de mostrar los avances y resultados obtenidos durante esta iteración. Estas evidencias permiten visualizar el funcionamiento de las funcionalidades desarrolladas, así como verificar el cumplimiento de las User Stories seleccionadas para el sprint. Asimismo, constituyen un respaldo para la revisión del incremento del producto, facilitando la evaluación del trabajo realizado por el equipo e identificando los aspectos que pueden mejorarse en las siguientes iteraciones.
-#### 5.2.2.5. Execution Evidence for Sprint Review
 
 Durante el Sprint 2 de NutriApp Integral, se implementaron
 las principales funcionalidades de la aplicación web
@@ -2305,8 +2304,31 @@ Las evidencias presentadas permiten identificar los cambios realizados durante e
 
 #### 5.2.3.5. Execution Evidence for Sprint Review
 
-Durante el Sprint 3 de NutriApp Integral, se desarrollaron y mejoraron funcionalidades orientadas al registro de hábitos, la definición de objetivos, el registro de alimentación y la actividad física. Estas funcionalidades permiten que los usuarios gestionen información relacionada con sus hábitos saludables y realicen un seguimiento de sus objetivos. Además de la primera versión del backend.
+Durante el Sprint 3 de NutriApp Integral, el equipo se enfocó en mejorar las funcionalidades de la aplicación web y desarrollar la primera versión del backend mediante ASP.NET Core.
 
+En esta iteración, se trabajaron funcionalidades relacionadas con la definición de objetivos personales, el seguimiento de hábitos saludables, la alimentación, la actividad física y la gestión de planes nutricionales.
+
+A continuación, se presentan las evidencias de ejecución correspondientes a este sprint.
+
+**Historial de hábitos saludables**
+
+Esta interfaz permite al usuario consultar sus registros de alimentación y actividad física, visualizar las cantidades registradas y filtrar la información mediante un rango de fechas.
+
+![Historial de hábitos saludables](https://raw.githubusercontent.com/1ASI0730-2620-16129-G2-NutriStartup/Report/master/assets/images/habitos-sprint3.png)
+
+**Ejecución del backend mediante Scalar**
+
+Durante este sprint se implementó la primera versión de la API REST utilizando ASP.NET Core. Mediante Scalar se pueden visualizar los endpoints disponibles y consultar las operaciones correspondientes a los diferentes módulos de la aplicación.
+
+![Ejecución del backend mediante Scalar](https://raw.githubusercontent.com/1ASI0730-2620-16129-G2-NutriStartup/Report/master/assets/images/scalar-backend-sprint3.png)
+
+**Video de demostración del Sprint 3**
+
+Como evidencia complementaria, se presenta el video de demostración de las funcionalidades desarrolladas durante esta iteración.
+
+[Ver video de demostración del Sprint 3](https://youtu.be/gneEDEEq9ow)
+
+Las evidencias presentadas permiten apreciar el avance funcional de NutriApp Integral, tanto en el frontend como en el desarrollo de los servicios REST del backend.
 **Backend con Scalar**
 ![Backend con Scalar](assets/images/scalar-backend-sprint3.png)
 
