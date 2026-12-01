@@ -2558,9 +2558,9 @@ En este video conoceremos al equipo detrás de **NutriApp Integral**, integrado 
 
 Presentaremos nuestra experiencia de trabajo colaborativo, las responsabilidades asumidas por cada integrante y los principales aprendizajes obtenidos durante el desarrollo del proyecto, destacando el esfuerzo conjunto que ha permitido transformar nuestra idea en una propuesta de solución digital.
 
-| **URL**                                                                                                                                                                                                                                                                                                                               | **Inicio** | **Duración** |
-|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|--------------|
-| [Ver video](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202416903_upc_edu_pe/IQAHV3EoJrFjR6wywYApEDGjAfZayC1ZSJ_4wrFevQovsUc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=cU6NqO)  | 00:00      | 06:24 min    |
+| **URL**                                                                 | **Inicio** | **Duración** |
+|-------------------------------------------------------------------------|------------|--------------|
+| [Ver video: https://youtu.be/CQQgbB7knsg](https://youtu.be/CQQgbB7knsg) | 00:00      | 06:24 min    |
 
 ![Video About The Team](assets/images/About-the-Team.png)
 
