@@ -2520,7 +2520,24 @@ A continuación, se presentan las principales evidencias de desarrollo registrad
 Las evidencias presentadas permiten identificar los cambios realizados durante el Sprint 4 y mantener la trazabilidad de las actividades relacionadas con la integración, configuración y preparación del despliegue de NutriApp Integral.
 #### 5.2.4.5. Execution Evidence for Sprint Review
 
+Durante el Sprint 4 de NutriApp Integral, el equipo se enfocó en integrar la aplicación frontend, desarrollada con Vue.js, con los servicios REST del backend, implementados con ASP.NET Core, y en preparar el despliegue de la versión integrada. A diferencia del Sprint 3, en el que el backend se ejecutó de forma local, en esta iteración la API quedó publicada en un servidor en línea y el frontend pasó a consumirla en lugar de depender de datos locales.
 
+Los principales avances que se evidencian en esta sección son:
+
+* Ejecución del backend desplegado y su documentación interactiva mediante Scalar.
+* Autenticación mediante token y manejo de roles de usuario.
+* Carga de datos iniciales mediante seeders y actualización de la base de datos mediante migraciones.
+* Comunicación entre el frontend y el backend, con persistencia de la información registrada por los usuarios.
+
+<img src="assets/images/ex_ev_sprint4_1.jpg">
+
+<img src="assets/images/ex_ev_sprint4_2.jpg">
+
+<img src="assets/images/ex_ev_sprint4_3.jpg">
+
+<img src="assets/images/ex_ev_sprint4_4.jpg">
+
+<img src="assets/images/ex_ev_sprint4_5.jpg">
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
