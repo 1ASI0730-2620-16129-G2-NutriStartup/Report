@@ -2404,6 +2404,19 @@ La API está desarrollada con ASP.NET Core y utiliza rutas versionadas bajo el p
 
 #### 5.2.3.8. Team Collaboration Insights during Sprint
 
+Durante el desarrollo del tercer sprint, todos los integrantes del equipo participaron activamente en las actividades planificadas para NutriApp Integral, enfocándose principalmente en el desarrollo del backend de la plataforma. En esta iteración, el trabajo estuvo orientado a implementar la lógica y los servicios REST necesarios para gestionar funcionalidades relacionadas con el registro de hábitos, la definición de objetivos, el registro de alimentación y el seguimiento de la actividad física.
+
+La colaboración entre los integrantes permitió distribuir las responsabilidades de acuerdo con las funcionalidades y los servicios backend contemplados en el Sprint Backlog. De esta manera, se avanzó en la implementación de los endpoints, la organización de las operaciones correspondientes y la preparación de los servicios para su posterior consumo desde el frontend. Este trabajo contribuyó a fortalecer la estructura del backend y a establecer una base para la integración de los distintos componentes de la plataforma.
+
+**Plataforma Backend:** https://nutriapp-backend-api.onrender.com/Scalar
+
+**Flujo de trabajo aplicado:**
+* Cada integrante trabajó en ramas individuales siguiendo la convención `feature/{bounded context name}`, creadas a partir de la rama develop, con el propósito de organizar los cambios según el bounded context o funcionalidad correspondiente.
+* Los avances se integraron a la rama develop mediante Pull Requests, permitiendo revisar las modificaciones y solicitar la aprobación de otro integrante antes de realizar la integración.
+* Los mensajes de los commits siguieron el estándar Conventional Commits (`feat:`, `fix:`, `docs:`, `style:`, entre otros), facilitando la identificación de los cambios realizados y manteniendo la trazabilidad del desarrollo.
+* Se procuró mantener una organización coordinada entre los integrantes responsables de los distintos servicios backend, buscando que las implementaciones mantuvieran correspondencia con las funcionalidades definidas en el Sprint Backlog.
+* Al finalizar el sprint, los cambios preparados para la publicación fueron integrados en la rama `main`, y luego fueron desplegados en render.
+
 ![Sprint 3 insights](assets/images/sprint3.png)
 
 ### 5.2.4. Sprint 4
