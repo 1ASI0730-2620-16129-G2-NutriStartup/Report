@@ -2393,7 +2393,7 @@ A continuación, se presentan las evidencias de ejecución correspondientes a es
 
 Durante este sprint se implementó la primera versión de la API REST utilizando ASP.NET Core. Mediante Scalar se pueden visualizar los endpoints disponibles y consultar las operaciones correspondientes a los diferentes módulos de la aplicación.
 
-![Ejecución del backend mediante Scalar](https://raw.githubusercontent.com/1ASI0730-2620-16129-G2-NutriStartup/Report/master/assets/images/scalar-backend-sprint3.png)
+![Ejecucion del backend mediante Scalar](assets/images/scalar-backend-sprint3.png)
 
 **Video de demostración del Sprint 3**
 
