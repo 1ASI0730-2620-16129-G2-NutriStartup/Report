@@ -2764,7 +2764,7 @@ Finalmente, las apreciaciones recopiladas servirán como insumo para el registro
 
 | **Segmento**   | **URL**                                                                                                                                                                                            | **Inicio** | **Duración** |
 |----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|--------------|
-| Personas que quieren reducir su peso | [Validation Interview - 1er segmento objetivo - Benjamin Peraltilla.mp4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202316162_upc_edu_pe/IQDmb_HMEF_DTIkhA7RNADDvAYfmwFB0_cOu5LyHi5KBwvY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=GhUvTU)  | 00:00      | 10:00 min    |
+| Personas que quieren reducir su peso | [Validation Interview - 1er segmento objetivo - Benjamin Peraltilla.mp4: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202316162_upc_edu_pe/IQDmb_HMEF_DTIkhA7RNADDvAYfmwFB0_cOu5LyHi5KBwvY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=GhUvTU](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202316162_upc_edu_pe/IQDmb_HMEF_DTIkhA7RNADDvAYfmwFB0_cOu5LyHi5KBwvY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=GhUvTU)  | 00:00      | 10:00 min    |
 
 ![Entrevista-1seg-1](assets/images/entrevista-validacion-persona-1.png)
 
@@ -2780,7 +2780,7 @@ Finalmente, las apreciaciones recopiladas servirán como insumo para el registro
 
 | **Segmento**   | **URL**                                                                                                                                                                                            | **Inicio** | **Duración** |
 |----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|--------------|
-| Personas que quieren reducir su peso | [Validation Interview - 1er segmento objetivo - Ian Figueroa.mp4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202316162_upc_edu_pe/IQDf22yWe0LJQqusFGXk4M4vARnTVk4eu-ZYNrtkHG2bQZg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=KKpW17)  | 00:00      | 04:51 min    |
+| Personas que quieren reducir su peso | [Validation Interview - 1er segmento objetivo - Ian Figueroa.mp4: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202316162_upc_edu_pe/IQDf22yWe0LJQqusFGXk4M4vARnTVk4eu-ZYNrtkHG2bQZg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=KKpW17](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202316162_upc_edu_pe/IQDf22yWe0LJQqusFGXk4M4vARnTVk4eu-ZYNrtkHG2bQZg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=KKpW17)  | 00:00      | 04:51 min    |
 
 ![Entrevista-1seg-2](assets/images/entrevista-validacion-persona-2.png)
 
@@ -2798,7 +2798,7 @@ Finalmente, las apreciaciones recopiladas servirán como insumo para el registro
 
 | **Segmento**   | **URL**                                                                                                                                                                                            | **Inicio** | **Duración** |
 |----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|--------------|
-| Nutricionista  | [Validation Interview - 2do segmento objetivo - Aida Luján.mp4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202416903_upc_edu_pe/IQDoOyEWR6R8RKxUto9dcdCoATnkrLUG83NJsPusfIjvZFU?e=LYXmAA)  | 00:00      | 19:29 min    |
+| Nutricionista  | [Validation Interview - 2do segmento objetivo - Aida Luján.mp4: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202416903_upc_edu_pe/IQDoOyEWR6R8RKxUto9dcdCoATnkrLUG83NJsPusfIjvZFU?e=LYXmAA](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202416903_upc_edu_pe/IQDoOyEWR6R8RKxUto9dcdCoATnkrLUG83NJsPusfIjvZFU?e=LYXmAA)  | 00:00      | 19:29 min    |
 
 ![Entrevista-1seg-2](assets/images/entrevista-validacion-nutricionista-1.png)
 
@@ -2812,7 +2812,7 @@ Finalmente, las apreciaciones recopiladas servirán como insumo para el registro
 
 | **Segmento**   | **URL**                                                                                                                                                                                            | **Inicio** | **Duración** |
 |----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|--------------|
-| Nutricionista  | [Validation Interview - 2do segmento objetivo - Sofía López.mp4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202416903_upc_edu_pe/IQC8Sa8lhJFHTZIazxerFDkeAdMIty81Qmtx9EBEI-jdzjw?e=rWIHsG)  | 00:00      | 19:50 min    |
+| Nutricionista  | [Validation Interview - 2do segmento objetivo - Sofía López.mp4: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202416903_upc_edu_pe/IQC8Sa8lhJFHTZIazxerFDkeAdMIty81Qmtx9EBEI-jdzjw?e=rWIHsG](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202416903_upc_edu_pe/IQC8Sa8lhJFHTZIazxerFDkeAdMIty81Qmtx9EBEI-jdzjw?e=rWIHsG)  | 00:00      | 19:50 min    |
 
 ![Entrevista-2seg-2](assets/images/entrevista-validacion-nutricionista-2.png)
 
