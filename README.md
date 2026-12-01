@@ -586,7 +586,7 @@ El objetivo de estas preguntas es conocer cómo los nutricionistas gestionan act
 
 | **Segmento**                       | **URL**                                                                                                                                                                                                                                                                                                                                                                      | **Inicio** | **Duración** |
 |------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|--------------|
-| Persona que desea reducir su peso  | [Entrevista - 1er seg obj - Ian Figueroa.mp4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202316162_upc_edu_pe/IQDlDtCL_ei4Qb_YIGWJaQIlAeEuAvIgLHjxuIUhSrMjzTo?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=SSALMI)  | 00:00      | 6:44 min     |
+| Persona que desea reducir su peso  | [Entrevista - 1er seg obj - Ian Figueroa.mp4: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202316162_upc_edu_pe/IQDlDtCL_ei4Qb_YIGWJaQIlAeEuAvIgLHjxuIUhSrMjzTo?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=SSALMI](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202316162_upc_edu_pe/IQDlDtCL_ei4Qb_YIGWJaQIlAeEuAvIgLHjxuIUhSrMjzTo?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=SSALMI)  | 00:00      | 6:44 min     |
 
 ![Entrevista-1seg-1](assets/images/entrevista-segmento1-1.jpg)
 
@@ -603,7 +603,7 @@ Ian prefiere utilizar solo su celular, por su comodidad, indicando que usaría l
 
 | **Segmento**                         | **URL**                                                                                                                                                                                                                                                                                                                                                                   | **Inicio** | **Duración** |
 |--------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|--------------|
-| Persona que desea reducir su peso    | [Entrevista - 1er segmento objetivo - Reyna.mp4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418250_upc_edu_pe/IQALxUMf-7IJSYYjTGmz_323AeVCUVKwezavhrncBzTUMp4?e=NxGDbP&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) | 00:00      | 4:59 min     |
+| Persona que desea reducir su peso    | [Entrevista - 1er segmento objetivo - Reyna.mp4: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418250_upc_edu_pe/IQALxUMf-7IJSYYjTGmz_323AeVCUVKwezavhrncBzTUMp4?e=NxGDbP&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418250_upc_edu_pe/IQALxUMf-7IJSYYjTGmz_323AeVCUVKwezavhrncBzTUMp4?e=NxGDbP&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) | 00:00      | 4:59 min     |
 
 ![Entrevista-1seg-2](assets/images/Entrevista-N2-Reyna.jpeg)
 
@@ -619,7 +619,7 @@ Reyna es una persona que busca reducir y controlar su peso principalmente para s
 
 | **Segmento**                       | **URL**                                                                                                                                                                                                                                                                                                                                                                      | **Inicio** | **Duración** |
 |------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|--------------|
-| Persona que desea reducir su peso  | [Entrevista - 1er seg obj - Benjamin Peraltilla.mp4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202316162_upc_edu_pe/IQBp6nPaDsRLRpVWXLze5Fc6AaCV5onDLzEDn4aGs8T3abI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=POedxl)  | 00:00      | 3:57 min     |
+| Persona que desea reducir su peso  | [Entrevista - 1er seg obj - Benjamin Peraltilla.mp4: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202316162_upc_edu_pe/IQBp6nPaDsRLRpVWXLze5Fc6AaCV5onDLzEDn4aGs8T3abI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=POedxl](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202316162_upc_edu_pe/IQBp6nPaDsRLRpVWXLze5Fc6AaCV5onDLzEDn4aGs8T3abI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=POedxl)  | 00:00      | 3:57 min     |
 
 ![Entrevista-1seg-3](assets/images/entrevista-segmento1-3.png)
 
@@ -637,7 +637,7 @@ Reyna es una persona que busca reducir y controlar su peso principalmente para s
 
 | **Segmento**   | **URL**                                                                                                                                                                                                                                                                                                                                                                    | **Inicio** | **Duración** |
 |----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|--------------|
-| Nutricionista  | [Entrevista - 2do seg obj - Cecilia Vallejos.mp4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202416903_upc_edu_pe/IQD6ZJJL4J-dRqyVz6pBUPMEAWjzu5v-e3l7sBAl0gjtXE0?e=DTUlho&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) | 00:00      | 8:50 min     |
+| Nutricionista  | [Entrevista - 2do seg obj - Cecilia Vallejos.mp4: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202416903_upc_edu_pe/IQD6ZJJL4J-dRqyVz6pBUPMEAWjzu5v-e3l7sBAl0gjtXE0?e=DTUlho&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202416903_upc_edu_pe/IQD6ZJJL4J-dRqyVz6pBUPMEAWjzu5v-e3l7sBAl0gjtXE0?e=DTUlho&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) | 00:00      | 8:50 min     |
 
 ![Entrevista-2seg-1](assets/images/entrevista-nutricionista-1.png)
 
@@ -653,7 +653,7 @@ Reyna es una persona que busca reducir y controlar su peso principalmente para s
 
 | **Segmento**   | **URL**                                                                                                                            | **Inicio** | **Duración** |
 |----------------|------------------------------------------------------------------------------------------------------------------------------------|------------|--------------|
-| Nutricionista  | [Entrevista - 2do seg obj - Mateo Salazar.mp4](https://drive.google.com/file/d/17HxGaRUOs86-KTjkGCxS8PjZ58aepxbJ/view?usp=sharing) | 00:00      | 3:33 min     |
+| Nutricionista  | [Entrevista - 2do seg obj - Mateo Salazar.mp4: https://drive.google.com/file/d/17HxGaRUOs86-KTjkGCxS8PjZ58aepxbJ/view?usp=sharing](https://drive.google.com/file/d/17HxGaRUOs86-KTjkGCxS8PjZ58aepxbJ/view?usp=sharing) | 00:00      | 3:33 min     |
 
 ![Entrevista-2seg-2](assets/images/Entrevista%20Sector%2002%20-%202.png)
 
@@ -669,7 +669,7 @@ Reyna es una persona que busca reducir y controlar su peso principalmente para s
 
 | **Segmento**   | **URL**                                                                                                                                                                          | **Inicio** | **Duración** |
 |----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|--------------|
-| Nutricionista  | [Entrevista - 2do seg obj - Marisol López.mp4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202312343_upc_edu_pe/IQBNWO9CkMKjRLvyVrbGqXy5AfvEvMAKSnSHuzDErCb30hE?e=GJzbUm) | 00:00      | 13:00 min    |
+| Nutricionista  | [Entrevista - 2do seg obj - Marisol López.mp4: https://upcedupe-my.sharepoint.com/:v:/g/personal/u202312343_upc_edu_pe/IQBNWO9CkMKjRLvyVrbGqXy5AfvEvMAKSnSHuzDErCb30hE?e=GJzbUm](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202312343_upc_edu_pe/IQBNWO9CkMKjRLvyVrbGqXy5AfvEvMAKSnSHuzDErCb30hE?e=GJzbUm) | 00:00      | 13:00 min    |
 
 ![Entrevista-3seg-2](assets/images/Entrevista3_Segmento2.png)
 
@@ -964,7 +964,7 @@ En esta sección se presenta el Product Backlog de NutriApp Integral, donde se o
 | 33      | TS-07         | API de planes nutricionales                          | Como desarrollador, quiero disponer de una API RESTful para gestionar los planes nutricionales, para permitir su creación y consulta por parte de nutricionistas autorizados.        | 8            |
 | 34      | TS-08         | API de suscripciones                                 | Como desarrollador, quiero disponer de una API RESTful para gestionar las suscripciones de los usuarios, para permitir el acceso y cambio entre planes.                              | 5            |
 
-Para acceder al Product Backlog: [Product Backlog - Trello](https://trello.com/b/a2InWiNJ/product-backlog)
+Para acceder al Product Backlog: [Product Backlog - Trello: https://trello.com/b/a2InWiNJ/product-backlog](https://trello.com/b/a2InWiNJ/product-backlog)
 
 <img src="assets/images/trello.png">
 
@@ -1064,7 +1064,7 @@ Ahora se presentará la propuesta de diseño de interfaz de usuario UI para el L
 
 Se ha decidió un diseño limpio, accesible y centrado en el usuario, garantizando que la estructura visual facilite la lectura de información y se genere confianza con nuestros servicios.
 
-[Enlace del Figma](https://www.figma.com/design/FiooxTSiD1Qo51M1spWB3b/Untitled?node-id=0-1&t=KkhtUXG3jjruWljb-1)
+[Enlace del Figma: https://www.figma.com/design/FiooxTSiD1Qo51M1spWB3b/Untitled?node-id=0-1&t=KkhtUXG3jjruWljb-1](https://www.figma.com/design/FiooxTSiD1Qo51M1spWB3b/Untitled?node-id=0-1&t=KkhtUXG3jjruWljb-1)
 
 ### 4.3.1. Landing Page Wireframe
 
@@ -1693,7 +1693,7 @@ Algunas de las prácticas que deben seguirse para alcanzar un código coherente,
 5. Procurar especificar el texto `alt` y las dimensiones `width` y `height` de las imágenes, ya que de esta manera se facilitará la disponibilidad del contenido. Por ejemplo:
 6. Se nos recomienda no usar el espacio al momento de utilizar los signos porque es más fácil de leerlo de esta forma.
 
-Referencia: [HTML5 Syntax](https://www.w3schools.com/html/html5_syntax.asp)
+Referencia: [HTML5 Syntax: https://www.w3schools.com/html/html5_syntax.asp](https://www.w3schools.com/html/html5_syntax.asp)
 
 #### CSS
 
@@ -1705,7 +1705,7 @@ Entre las prácticas empleadas se menciona:
 4. Usar comentarios para explicar el código.
 5. Utilizar nombres de clase significativos o genéricos, nombres que reflejen el propósito de su elemento.
 
-Referencia: [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html)
+Referencia: [Google HTML/CSS Style Guide: https://google.github.io/styleguide/htmlcssguide.html](https://google.github.io/styleguide/htmlcssguide.html)
 
 #### JavaScript
 
@@ -1718,7 +1718,7 @@ Algunas de las mejores prácticas para programar incluyen:
 5. Encapsular lógica en funciones: Mantener el código modular y reutilizable mediante el uso de funciones.
 6. Seguir un estilo de codificación uniforme: Mantener un formato consistente mejora la legibilidad del código.
 
-Referencia: [JavaScript Best Practices](https://www.w3schools.com/js/DEFAULT.asp)
+Referencia: [JavaScript Best Practices: https://www.w3schools.com/js/DEFAULT.asp](https://www.w3schools.com/js/DEFAULT.asp)
 
 #### Vue.js
 
@@ -1730,7 +1730,7 @@ Para asegurar que el código en Vue.js sea claro y eficiente, se recomiendan las
 4. Emplear Vue Router para la navegación: Usar Vue Router para gestionar eficazmente la navegación entre vistas.
 5. Documentar componentes: Incluir comentarios y documentación sobre props, eventos y métodos dentro de los componentes.
 
-Referencia: [Vue.js Guide](https://vuejs.org/guide/introduction)
+Referencia: [Vue.js Guide: https://vuejs.org/guide/introduction](https://vuejs.org/guide/introduction)
 
 #### C# (Domain-Driven Design)
 
@@ -1741,7 +1741,7 @@ Para asegurar que el código en C# siga los principios de Domain-Driven Design (
 3. Usar agregados para gestionar la consistencia: Los agregados son entidades que se agrupan para garantizar la consistencia de los cambios en el modelo.
 4. Implementar repositorios para el acceso a datos: Los repositorios son responsables de la persistencia y recuperación de los agregados.
 5. Aplicar patrones de diseño adecuados: Utilizar patrones de diseño como CQRS, Event Sourcing y DDD para estructurar el código de manera efectiva.
-   Referencia: [Domain-Driven Design](https://www.domainlanguage.com/ddd/reference/)
+   Referencia: [Domain-Driven Design: https://www.domainlanguage.com/ddd/reference/](https://www.domainlanguage.com/ddd/reference/)
 
 ### 5.1.4. Software Deployment Configuration
 
