@@ -99,7 +99,13 @@
 | 39.0    | 06/11/2026 | Poly Gabriel Alcantara Baldeon            | Se actualizó la sección de Style Guidelines.                                                                                                                                                         |
 | 40.0    | 08/11/2026 | Alejandro Franklin Mendoza Vergara        | Se añadió la sección de Team Collaboration Insights during Sprint del Sprint 2.                                                                                                                      |
 | 41.0    | 09/11/2026 | Gabriel Alejandro Vilchez Vite            | Se añadió la sección de Validation Interviews y la de Diseño de Entrevistas.                                                                                                                         |
-| 42.0    | 20/11 2026 | Poly Gabriel Alcantara Baldeon            | Se añadió el Sprint Backlog 3.                                                                                                                                                                       |
+| 42.0    | 20/11/2026 | Poly Gabriel Alcantara Baldeon            | Se añadió el Sprint Backlog 3.                                                                                                                                                                       |
+| 43.0| 26/11/2026| Gabriel Alejandro Vilchez Vite | Se actualizaró la sección de anexos.|
+| 44.0| 29/11/2026| Poly Gabriel Alcantara Baldeon| Se actualizó el student outcome y la sección de Development Evidence for Sprint Review del Sprint 3. |
+| 45.0| 29/11/2026| Gabriel Alejandro Vilchez Vite| Se actualizaron los Sprint Backlog 2 y 3, el student outcome y se empezó con el sprint 4. |
+| 46.0| 30/11/2026| Giordano Sebastian Del Ángel Trejo Espejo| Se añadió una entrevista a la sección de Validation Interview y se actualizó el student outcome.|
+| 47.0| 30/11/2026| Gabriel Alejandro Vilchez Vite| Se agrego el Sprint Planning 4 y la sección de Aspect Leaders and Collaborators del Sprint 4, además se actualizó los anteriores Sprint Planning y ñps Execution Evidence. Yambién se añadio un nuevo validation interview. |
+| 48.0 | 30/11/2026| Poly Gabriel Alcantara Baldeon| Se actualizó el Execution Evidence for Sprint 2 y 3 y las conclusiones del student outcome, además se añadió el Sprint Backlog 4.|
 
 ## Project Report Collaboration Insights
 
